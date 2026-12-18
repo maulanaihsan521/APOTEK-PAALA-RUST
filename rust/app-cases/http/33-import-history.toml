@@ -1,0 +1,13 @@
+[request]
+method = "GET"
+path = "/api/imports/history"
+
+[request.headers]
+Authorization = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5NzUwNjUyOCwiZXhwIjoyMTEyODY2NTI4fQ.gwEbH_j2tXYPqu1nmd4FRX6ZhBegcR1tsccNp9cbRDg"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"

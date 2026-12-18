@@ -1,0 +1,1 @@
+[{"id":1,"username":"admin","full_name":"Admin Apotek","email":"admin@apotekpahala.local","role":"admin","is_active":true,"theme":"light","font_scale":"normal"},{"id":2,"username":"petugas","full_name":"Petugas Apotek","email":"petugas@apotekpahala.local","role":"petugas","is_active":true,"theme":"light","font_scale":"normal"}]

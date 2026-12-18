@@ -1,0 +1,13 @@
+[request]
+method = "GET"
+path = "/api/weather?start=2025-12-01&end=2025-12-31&page=1&page_size=5"
+
+[request.headers]
+Authorization = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5NzUwNjUyOCwiZXhwIjoyMTEyODY2NTI4fQ.gwEbH_j2tXYPqu1nmd4FRX6ZhBegcR1tsccNp9cbRDg"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"

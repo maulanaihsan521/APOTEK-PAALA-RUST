@@ -1,0 +1,63 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "app",
+  "run": [
+    "python",
+    "backend/run.py",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "{port}"
+  ],
+  "normalize": [
+    "key-order",
+    "timestamps"
+  ],
+  "timeout_secs": 30,
+  "http": {
+    "fresh": [
+      "storage/record-pristine.db"
+    ],
+    "ready_secs": 180,
+    "ready_request": "GET /health"
+  },
+  "recorded": [
+    "00-health",
+    "01-app-info",
+    "02-landing",
+    "03-medicines-anon",
+    "04-login-wrong",
+    "05-me-admin",
+    "06-medicines",
+    "07-medicine-detail",
+    "08-categories",
+    "09-sales-list",
+    "10-sales-summary",
+    "11-weather-list",
+    "12-weather-summary",
+    "13-inventory",
+    "14-inventory-summary",
+    "15-inventory-movements",
+    "16-dashboard",
+    "17-pred-options",
+    "18-pred-latest",
+    "19-pred-series",
+    "20-pred-comparison",
+    "21-pred-evaluations",
+    "22-pred-model-status",
+    "23-procurement-latest",
+    "24-procurement-list",
+    "25-reports-types",
+    "26-reports-summary",
+    "27-reports-range",
+    "28-settings",
+    "29-users-admin",
+    "30-users-forbidden",
+    "31-notifications",
+    "32-activities",
+    "33-import-history",
+    "34-unknown-route",
+    "35-login-admin"
+  ],
+  "error_bodies": "status-only"
+}

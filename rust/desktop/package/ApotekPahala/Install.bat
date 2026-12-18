@@ -1,0 +1,4 @@
+@echo off
+echo Membuat shortcut Apotek Pahala ...
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$ws = New-Object -ComObject WScript.Shell; $app = Join-Path %~dp0 'apotek-desktop.exe'; if (-not $app) { $app = Join-Path (Get-Location) 'apotek-desktop.exe' }; $desk = [Environment]::GetFolderPath('Desktop'); $s = $ws.CreateShortcut((Join-Path $desk 'Apotek Pahala.lnk')); $s.TargetPath = $app; $s.WorkingDirectory = (Split-Path $app); $s.Description = 'Apotek Pahala - Pharmacy Intelligence'; $s.Save(); $menu = [Environment]::GetFolderPath('Programs'); $s2 = $ws.CreateShortcut((Join-Path $menu 'Apotek Pahala.lnk')); $s2.TargetPath = $app; $s2.WorkingDirectory = (Split-Path $app); $s2.Description = 'Apotek Pahala - Pharmacy Intelligence'; $s2.Save(); Write-Host 'Shortcut dibuat di Desktop dan Start Menu.'"
+pause

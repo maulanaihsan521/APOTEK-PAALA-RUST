@@ -1,0 +1,39 @@
+﻿<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apotek Pahala - Pharmacy Intelligence</title>
+    <style>
+      body { margin:0; font-family:'Segoe UI',sans-serif; background:#F5F8FA; color:#18343D; }
+      .wrap { max-width:1180px; margin:0 auto; padding:20px 16px 48px; }
+      header.app { display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+      header.app h1 { color:#0B5F52; margin:8px 0 2px; }
+      header.app p { color:#718096; margin:0; }
+      .card { background:#fff; border:1px solid #E3EBEF; border-radius:14px; padding:16px 18px; margin-top:16px; box-shadow:0 4px 18px rgba(11,95,82,.05); }
+      .card h2 { margin:0 0 10px; font-size:17px; color:#0B5F52; }
+      .kpis { display:flex; gap:12px; flex-wrap:wrap; }
+      .kpi { background:#F5F8FA; border:1px solid #E3EBEF; border-radius:10px; padding:10px 14px; min-width:130px; }
+      .kpi b { display:block; font-size:19px; color:#087F6B; }
+      .kpi span { color:#718096; font-size:12px; }
+      table { border-collapse:collapse; width:100%; font-size:13px; }
+      th { background:#087F6B; color:#fff; text-align:left; padding:6px 8px; }
+      td { border-bottom:1px solid #E3EBEF; padding:5px 8px; }
+      input, button { font:inherit; }
+      input { padding:9px 11px; border:1px solid #C9D6DD; border-radius:8px; margin:4px 6px 4px 0; }
+      button { padding:9px 16px; border:0; border-radius:8px; background:#087F6B; color:#fff; cursor:pointer; font-weight:600; }
+      button:hover { background:#0B5F52; }
+      .err { color:#B3261E; }
+      .muted { color:#718096; font-size:13px; }
+      pre { background:#F5F8FA; border:1px solid #E3EBEF; border-radius:8px; padding:10px; overflow:auto; font-size:12px; }
+      .grid { display:grid; grid-template-columns:1fr; gap:0; }
+      @media (min-width: 900px) { .grid { grid-template-columns:1fr 1fr; gap:16px; } .grid .card { margin-top:16px; } }
+    </style>
+  </head>
+  <body>
+    <script type="module">
+      import init from "./ui.js";
+      init();
+    </script>
+  </body>
+</html>

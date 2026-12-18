@@ -1,0 +1,73 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "app/seed/daily_sales.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "parse-qty-rs",
+  "exports": [
+    {
+      "name": "parse_qty",
+      "file": "app/seed/daily_sales.py",
+      "line": 45,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "parse_date8",
+      "file": "app/seed/daily_sales.py",
+      "line": 56,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "parse_dbf_header",
+      "file": "app/seed/daily_sales.py",
+      "line": 67,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "iter_dbf_rows",
+      "file": "app/seed/daily_sales.py",
+      "line": 88,
+      "reason": "generator: returns a lazy iterator"
+    },
+    {
+      "name": "iter_zip_rows",
+      "file": "app/seed/daily_sales.py",
+      "line": 110,
+      "reason": "generator: returns a lazy iterator"
+    },
+    {
+      "name": "aggregate_daily_sales",
+      "file": "app/seed/daily_sales.py",
+      "line": 138,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "load_daily_sales",
+      "file": "app/seed/daily_sales.py",
+      "line": 247,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "weekly_from_daily",
+      "file": "app/seed/daily_sales.py",
+      "line": 257,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    }
+  ]
+}

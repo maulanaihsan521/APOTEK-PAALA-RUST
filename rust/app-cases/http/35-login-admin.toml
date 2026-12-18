@@ -1,0 +1,14 @@
+[request]
+method = "POST"
+path = "/api/auth/login"
+body = "username=admin&password=admin123"
+
+[request.headers]
+Content-Type = "application/x-www-form-urlencoded"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"

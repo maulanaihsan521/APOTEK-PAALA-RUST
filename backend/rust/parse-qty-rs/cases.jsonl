@@ -1,0 +1,1211 @@
+{"fn": "parse_qty", "args": ["é"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["aa..b"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a..b"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a:b:c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["line1\nline2"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a😀b😀ckey_name-1"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["İstanbul"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["trailing."], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [{"$undefined": true}], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [":"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["  padded  "], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["emoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ns:key.path"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["{name} has {count} itemsHello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ünïcödé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["日本語のテキスト"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["﻿bom"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["İstanbulsrc/a/b.ts"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["key_name-1"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a.b.c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["./x/**/*.json./x/**/*.json"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["hello world"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["éabc"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ns:key.pathtab\tseparated"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["src/a/b.ts"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["tab\tseparated"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["HELLO"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["./x/**/*.json"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a:b:cstraße"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["straße"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ab"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [""], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abc﻿bom"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a:b:cHELLO"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a..b😀"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["helloemoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a😀b😀c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [":straße"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["{name} has {count} items"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["Hello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abc"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a:b:cline1\nline2"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["HELLOHELLO"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a..b./x/**/*.json"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["hello"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ΣΊΣΥΦΟΣhello"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["line1\nline2HELLO"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["éHello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ns:key.pathns:key.path"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["line1\nline2{name} has {count} items"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["{name} has {count} items日本語のテキスト"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ünïcödé﻿bom"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["./x/**/*.jsonΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abcemoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["hello worldns:key.path"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["{name} has {count} itemsΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["😀"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["aünïcödé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["key_name-1ns:key.path"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["{name} has {count} itemsünïcödé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["😀tab\tseparated"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [".leading"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["src/a/b.tstrailing."], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a.b.ca.b.c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [".leadingtrailing."], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["./x/**/*.jsonİstanbul"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ΣΊΣΥΦΟΣHello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [".leadingkey_name-1"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [":./x/**/*.json"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["./x/**/*.jsonsrc/a/b.ts"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["HELLO.leading"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["İstanbula"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["HELLO😀"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["src/a/b.tsa😀b😀c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ΣΊΣΥΦΟΣkey_name-1"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["./x/**/*.jsontrailing."], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a😀b😀cabc"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["日本語のテキスト:"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ünïcödéa:b:c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["src/a/b.tstab\tseparated"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ns:key.path  padded  "], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abcünïcödé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ns:key.patha..b"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abchello"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [".leadinga"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abünïcödé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a.b.ckey_name-1"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["日本語のテキストabc"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["src/a/b.ts  padded  "], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["HELLO./x/**/*.json"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [":key_name-1"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["emoji 👍🏽 mix  padded  "], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [":a😀b😀c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a:b:chello world"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a:b:c:"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["key_name-1trailing."], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["./x/**/*.json﻿bom"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a.b.chello world"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["helloa:b:c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ünïcödéhello world"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ΣΊΣΥΦΟΣ日本語のテキスト"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["hello worldHELLO"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["emoji 👍🏽 mixé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a..b{name} has {count} items"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["日本語のテキストhello world"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["key_name-1😀"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["Hello WorldHello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["straßeΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ab.leading"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["日本語のテキストé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["  padded  a:b:c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["straße  padded  "], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["line1\nline2:"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["  padded  a.b.c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["straßeHello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [":.leading"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["Hello Worldkey_name-1"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a.b.ctab\tseparated"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["İstanbulΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["éİstanbul"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["İstanbulİstanbul"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["src/a/b.ts😀"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["Hello Worldİstanbul"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ns:key.patha😀b😀c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["trailing.a..b"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["  padded  abc"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["src/a/b.tsé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a:b:c  padded  "], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["😀src/a/b.ts"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["  padded  ab"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [":﻿bom"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["hello{name} has {count} items"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["éa"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ünïcödéab"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ΣΊΣΥΦΟΣa😀b😀c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["key_name-1a..b"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["trailing.tab\tseparated"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["  padded  .leading"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a😀b😀ca"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["straßea..b"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["emoji 👍🏽 mixHELLO"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["HELLOHello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["HELLOünïcödé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["{name} has {count} itemsa😀b😀c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["tab\tseparated﻿bom"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["﻿bom:"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["straße{name} has {count} items"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["hello worldhello world"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["😀./x/**/*.json"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["tab\tseparated日本語のテキスト"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abc{name} has {count} items"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a😀b😀cHello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["::"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [":tab\tseparated"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [".leadinga😀b😀c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a.b.cemoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["  padded  line1\nline2"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["tab\tseparatedabc"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ns:key.pathline1\nline2"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["{name} has {count} itemsab"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a.b.cünïcödé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abcΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [".leading  padded  "], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["hello worldhello"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ünïcödéHello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a..ba:b:c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ns:key.pathHello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["hellokey_name-1"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ΣΊΣΥΦΟΣa:b:c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ünïcödé./x/**/*.json"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["日本語のテキストa.b.c"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["trailing.日本語のテキスト"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["İstanbul./x/**/*.json"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a..ba..b"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["straßeemoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a..bline1\nline2"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["😀abc"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["  padded    padded  "], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["trailing.abc"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a﻿bom"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["./x/**/*.jsonline1\nline2"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["﻿bomtab\tseparated"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["absrc/a/b.ts"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["line1\nline2Hello World"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a😀b😀c.leading"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["{name} has {count} itemshello world"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": [".leadingstraße"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ünïcödéünïcödé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["tab\tseparated.leading"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["abHELLO"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a😀b😀cünïcödé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["line1\nline2straße"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["İstanbula..b"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["./x/**/*.json.leading"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["😀ünïcödé"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["Hello Worlda"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["héllo wörld"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["👍🏽 thumbs"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["日本語"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["ılık ırmak"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["👨‍👩‍👧 family"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a b"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a😀b"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a²b x½ y①"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["aⅠb Ⅻ"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["a𐐀b 𝐀bc"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["कि ٣٤"], "ok": null, "post": true}
+{"fn": "parse_qty", "args": ["33840.00"], "ok": {"$float": "33840.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12794.00"], "ok": {"$float": "12794.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["110000.00"], "ok": {"$float": "110000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["255850.00"], "ok": {"$float": "255850.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2576.00"], "ok": {"$float": "2576.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2500.00"], "ok": {"$float": "2500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12700.00"], "ok": {"$float": "12700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7856.00"], "ok": {"$float": "7856.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8250.00"], "ok": {"$float": "8250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["715.00"], "ok": {"$float": "715.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["49200.00"], "ok": {"$float": "49200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3220.00"], "ok": {"$float": "3220.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["300.00"], "ok": {"$float": "300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["46500.00"], "ok": {"$float": "46500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["578.00"], "ok": {"$float": "578.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["16500.00"], "ok": {"$float": "16500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["700"], "ok": {"$float": "700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["457.00"], "ok": {"$float": "457.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": [";20"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["280.00"], "ok": {"$float": "280.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4300.00"], "ok": {"$float": "4300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["352.00"], "ok": {"$float": "352.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["430.00"], "ok": {"$float": "430.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["855.00"], "ok": {"$float": "855.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["593.00"], "ok": {"$float": "593.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["286.00"], "ok": {"$float": "286.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4180.00"], "ok": {"$float": "4180.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12"], "ok": {"$float": "12.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6600.00"], "ok": {"$float": "6600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["13040.00"], "ok": {"$float": "13040.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["20900.00"], "ok": {"$float": "20900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3630.00"], "ok": {"$float": "3630.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["349.00"], "ok": {"$float": "349.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["450.00"], "ok": {"$float": "450.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8800.00"], "ok": {"$float": "8800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["654.00"], "ok": {"$float": "654.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["780.00"], "ok": {"$float": "780.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["29700.00"], "ok": {"$float": "29700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["458.00"], "ok": {"$float": "458.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4470.00"], "ok": {"$float": "4470.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["275.00"], "ok": {"$float": "275.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["350.00"], "ok": {"$float": "350.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1664.00"], "ok": {"$float": "1664.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["803.00"], "ok": {"$float": "803.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["900.00"], "ok": {"$float": "900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4860.00"], "ok": {"$float": "4860.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["24500.00"], "ok": {"$float": "24500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4000.00"], "ok": {"$float": "4000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3000.00"], "ok": {"$float": "3000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["220.00"], "ok": {"$float": "220.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11000.00"], "ok": {"$float": "11000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6664.00"], "ok": {"$float": "6664.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["13000.00"], "ok": {"$float": "13000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["480.00"], "ok": {"$float": "480.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["650.00"], "ok": {"$float": "650.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11600.00"], "ok": {"$float": "11600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["198.00"], "ok": {"$float": "198.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["238.00"], "ok": {"$float": "238.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["37500.00"], "ok": {"$float": "37500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["500000.00"], "ok": {"$float": "500000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2830.00"], "ok": {"$float": "2830.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5"], "ok": {"$float": "5.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["45200.00"], "ok": {"$float": "45200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["13500.00"], "ok": {"$float": "13500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["39600.00"], "ok": {"$float": "39600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["34830.00"], "ok": {"$float": "34830.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1100.00"], "ok": {"$float": "1100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["475.00"], "ok": {"$float": "475.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["555.00"], "ok": {"$float": "555.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["20000.00"], "ok": {"$float": "20000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6080.00"], "ok": {"$float": "6080.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9000.00"], "ok": {"$float": "9000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["513.00"], "ok": {"$float": "513.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4540.00"], "ok": {"$float": "4540.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9200.00"], "ok": {"$float": "9200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["45840.00"], "ok": {"$float": "45840.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["76100.00"], "ok": {"$float": "76100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["0  00"], "ok": {"$float": "0.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["20730.00"], "ok": {"$float": "20730.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3570.00"], "ok": {"$float": "3570.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["182.50"], "ok": 182.5, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7000.00"], "ok": {"$float": "7000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2560.00"], "ok": {"$float": "2560.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["600.00"], "ok": {"$float": "600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6240.00"], "ok": {"$float": "6240.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["16420.00"], "ok": {"$float": "16420.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["186.00"], "ok": {"$float": "186.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["476.00"], "ok": {"$float": "476.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4630.00"], "ok": {"$float": "4630.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["287.00"], "ok": {"$float": "287.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8500.00"], "ok": {"$float": "8500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["721.00"], "ok": {"$float": "721.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["41310.00"], "ok": {"$float": "41310.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["446.00"], "ok": {"$float": "446.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["117.00"], "ok": {"$float": "117.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12950.00"], "ok": {"$float": "12950.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["108.00"], "ok": {"$float": "108.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4770.00"], "ok": {"$float": "4770.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10000.00"], "ok": {"$float": "10000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["38700.00"], "ok": {"$float": "38700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["387.00"], "ok": {"$float": "387.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["192.00"], "ok": {"$float": "192.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6564.00"], "ok": {"$float": "6564.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["181.00"], "ok": {"$float": "181.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["695.00"], "ok": {"$float": "695.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["59800.00"], "ok": {"$float": "59800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["65400.00"], "ok": {"$float": "65400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["467.00"], "ok": {"$float": "467.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["144.00"], "ok": {"$float": "144.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["211.00"], "ok": {"$float": "211.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["310.00"], "ok": {"$float": "310.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["240.00"], "ok": {"$float": "240.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["32400.00"], "ok": {"$float": "32400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12900.00"], "ok": {"$float": "12900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["587.00"], "ok": {"$float": "587.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1161.00"], "ok": {"$float": "1161.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5700.00"], "ok": {"$float": "5700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["85200.00"], "ok": {"$float": "85200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["285.00"], "ok": {"$float": "285.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2520.00"], "ok": {"$float": "2520.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["29430.00"], "ok": {"$float": "29430.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["148.00"], "ok": {"$float": "148.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["24400.00"], "ok": {"$float": "24400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["298.00"], "ok": {"$float": "298.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1980.00"], "ok": {"$float": "1980.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["00020"], "ok": {"$float": "20.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["n10"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["46800.00"], "ok": {"$float": "46800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7"], "ok": {"$float": "7.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["178.00"], "ok": {"$float": "178.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["65000.00"], "ok": {"$float": "65000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["673.00"], "ok": {"$float": "673.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5228.00"], "ok": {"$float": "5228.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["427.00"], "ok": {"$float": "427.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["248.00"], "ok": {"$float": "248.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1232.00"], "ok": {"$float": "1232.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6660.00"], "ok": {"$float": "6660.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["308.00"], "ok": {"$float": "308.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9860.00"], "ok": {"$float": "9860.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["170.00"], "ok": {"$float": "170.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["22260.00"], "ok": {"$float": "22260.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6840.00"], "ok": {"$float": "6840.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["700.00"], "ok": {"$float": "700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["167.00"], "ok": {"$float": "167.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1406.00"], "ok": {"$float": "1406.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["31500.00"], "ok": {"$float": "31500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["252000.00"], "ok": {"$float": "252000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["×4"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["50"], "ok": {"$float": "50.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12500.00"], "ok": {"$float": "12500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["231.00"], "ok": {"$float": "231.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["+20"], "ok": {"$float": "20.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10500.00"], "ok": {"$float": "10500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["762.00"], "ok": {"$float": "762.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["172"], "ok": {"$float": "172.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["92"], "ok": {"$float": "92.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["13160.00"], "ok": {"$float": "13160.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["411.00"], "ok": {"$float": "411.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["202.00"], "ok": {"$float": "202.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["17500.00"], "ok": {"$float": "17500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["212.00"], "ok": {"$float": "212.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["556.00"], "ok": {"$float": "556.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["312.00"], "ok": {"$float": "312.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["504.00"], "ok": {"$float": "504.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["19950.00"], "ok": {"$float": "19950.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["34480.00"], "ok": {"$float": "34480.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12150.00"], "ok": {"$float": "12150.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10340.00"], "ok": {"$float": "10340.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["19550.00"], "ok": {"$float": "19550.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["32760.00"], "ok": {"$float": "32760.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9500.00"], "ok": {"$float": "9500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["512.00"], "ok": {"$float": "512.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4696.00"], "ok": {"$float": "4696.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["158600.00"], "ok": {"$float": "158600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6536.00"], "ok": {"$float": "6536.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["817.00"], "ok": {"$float": "817.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5040.00"], "ok": {"$float": "5040.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1295.00"], "ok": {"$float": "1295.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["16"], "ok": {"$float": "16.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2120.00"], "ok": {"$float": "2120.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3150.00"], "ok": {"$float": "3150.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["746.00"], "ok": {"$float": "746.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1870.00"], "ok": {"$float": "1870.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6500.00"], "ok": {"$float": "6500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1425.00"], "ok": {"$float": "1425.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3840.00"], "ok": {"$float": "3840.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["36300.00"], "ok": {"$float": "36300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["14500.00"], "ok": {"$float": "14500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1183.00"], "ok": {"$float": "1183.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1450.00"], "ok": {"$float": "1450.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["359.00"], "ok": {"$float": "359.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["104.00"], "ok": {"$float": "104.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4620.00"], "ok": {"$float": "4620.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["108"], "ok": {"$float": "108.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5840.00"], "ok": {"$float": "5840.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["988.00"], "ok": {"$float": "988.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["404.00"], "ok": {"$float": "404.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["566.00"], "ok": {"$float": "566.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["206.00"], "ok": {"$float": "206.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18720.00"], "ok": {"$float": "18720.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6020.00"], "ok": {"$float": "6020.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["19250.00"], "ok": {"$float": "19250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["39996.00"], "ok": {"$float": "39996.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5370.00"], "ok": {"$float": "5370.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["216.00"], "ok": {"$float": "216.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18000.00"], "ok": {"$float": "18000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5850.00"], "ok": {"$float": "5850.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["94500.00"], "ok": {"$float": "94500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["369.00"], "ok": {"$float": "369.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["24000.00"], "ok": {"$float": "24000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1747.00"], "ok": {"$float": "1747.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["38050.00"], "ok": {"$float": "38050.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["25500.00"], "ok": {"$float": "25500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["47952.00"], "ok": {"$float": "47952.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["181.64"], "ok": 181.64, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["46200.00"], "ok": {"$float": "46200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["136.00"], "ok": {"$float": "136.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["151.00"], "ok": {"$float": "151.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["296.00"], "ok": {"$float": "296.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6410.00"], "ok": {"$float": "6410.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["42500.00"], "ok": {"$float": "42500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["93.00"], "ok": {"$float": "93.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["311.19"], "ok": 311.19, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["144000.00"], "ok": {"$float": "144000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["52950.00"], "ok": {"$float": "52950.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["154.93"], "ok": 154.93, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["333.00"], "ok": {"$float": "333.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1540.00"], "ok": {"$float": "1540.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["48"], "ok": {"$float": "48.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["166.00"], "ok": {"$float": "166.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5100.00"], "ok": {"$float": "5100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["30.00"], "ok": {"$float": "30.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1208.00"], "ok": {"$float": "1208.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4730.00"], "ok": {"$float": "4730.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["34"], "ok": {"$float": "34.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["64800.00"], "ok": {"$float": "64800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["470.00"], "ok": {"$float": "470.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8499.00"], "ok": {"$float": "8499.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["19000.00"], "ok": {"$float": "19000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["760.00"], "ok": {"$float": "760.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["209"], "ok": {"$float": "209.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11500.00"], "ok": {"$float": "11500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4720.00"], "ok": {"$float": "4720.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["93500.00"], "ok": {"$float": "93500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["697.00"], "ok": {"$float": "697.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["518.00"], "ok": {"$float": "518.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["13120.00"], "ok": {"$float": "13120.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["347.00"], "ok": {"$float": "347.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8652.00"], "ok": {"$float": "8652.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["95.00"], "ok": {"$float": "95.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["396.00"], "ok": {"$float": "396.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["35.00"], "ok": {"$float": "35.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["21600.00"], "ok": {"$float": "21600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["524.00"], "ok": {"$float": "524.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["707.00"], "ok": {"$float": "707.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["147000.00"], "ok": {"$float": "147000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1972.00"], "ok": {"$float": "1972.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u000530"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2660.00"], "ok": {"$float": "2660.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["327.00"], "ok": {"$float": "327.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["54360.00"], "ok": {"$float": "54360.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["00 10"], "ok": {"$float": "10.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1086.00"], "ok": {"$float": "1086.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["696.00"], "ok": {"$float": "696.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1920.00"], "ok": {"$float": "1920.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12080.00"], "ok": {"$float": "12080.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["214.00"], "ok": {"$float": "214.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["29900.00"], "ok": {"$float": "29900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5650.00"], "ok": {"$float": "5650.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["48900.00"], "ok": {"$float": "48900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4390.00"], "ok": {"$float": "4390.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["806.00"], "ok": {"$float": "806.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2812.00"], "ok": {"$float": "2812.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["57800.00"], "ok": {"$float": "57800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5080.00"], "ok": {"$float": "5080.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["99.00"], "ok": {"$float": "99.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["72000.00"], "ok": {"$float": "72000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["114000.00"], "ok": {"$float": "114000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["273.00"], "ok": {"$float": "273.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["190.00"], "ok": {"$float": "190.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["776.00"], "ok": {"$float": "776.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["705.00"], "ok": {"$float": "705.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18200.00"], "ok": {"$float": "18200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["361.00"], "ok": {"$float": "361.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["13200.00"], "ok": {"$float": "13200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7200.00"], "ok": {"$float": "7200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["320"], "ok": {"$float": "320.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["48000.00"], "ok": {"$float": "48000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6"], "ok": {"$float": "6.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3600.00"], "ok": {"$float": "3600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["172.00"], "ok": {"$float": "172.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["367.00"], "ok": {"$float": "367.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["258.00"], "ok": {"$float": "258.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["660.00"], "ok": {"$float": "660.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9768.00"], "ok": {"$float": "9768.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["687.00"], "ok": {"$float": "687.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["450"], "ok": {"$float": "450.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["30360.00"], "ok": {"$float": "30360.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["100.00"], "ok": {"$float": "100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["672.00"], "ok": {"$float": "672.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["770.00"], "ok": {"$float": "770.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["23800.00"], "ok": {"$float": "23800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3270.00"], "ok": {"$float": "3270.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6160.00"], "ok": {"$float": "6160.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["37800.00"], "ok": {"$float": "37800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["67200.00"], "ok": {"$float": "67200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["73700.00"], "ok": {"$float": "73700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3692.00"], "ok": {"$float": "3692.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["717.00"], "ok": {"$float": "717.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9380.00"], "ok": {"$float": "9380.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7984.00"], "ok": {"$float": "7984.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["277.00"], "ok": {"$float": "277.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["331.00"], "ok": {"$float": "331.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["824.00"], "ok": {"$float": "824.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["25000.00"], "ok": {"$float": "25000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5870.00"], "ok": {"$float": "5870.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1059.00"], "ok": {"$float": "1059.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2310.00"], "ok": {"$float": "2310.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1020"], "ok": {"$float": "1020.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["22710.00"], "ok": {"$float": "22710.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1284.00"], "ok": {"$float": "1284.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["500"], "ok": {"$float": "500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["83700.00"], "ok": {"$float": "83700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8640.00"], "ok": {"$float": "8640.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["27"], "ok": {"$float": "27.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9450.00"], "ok": {"$float": "9450.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2550.00"], "ok": {"$float": "2550.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["110"], "ok": {"$float": "110.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["38500.00"], "ok": {"$float": "38500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["257.00"], "ok": {"$float": "257.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["176.00"], "ok": {"$float": "176.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3996.00"], "ok": {"$float": "3996.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["305.00"], "ok": {"$float": "305.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["24600.00"], "ok": {"$float": "24600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["830.00"], "ok": {"$float": "830.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["106.00"], "ok": {"$float": "106.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["799.00"], "ok": {"$float": "799.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["69200.00"], "ok": {"$float": "69200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["177.00"], "ok": {"$float": "177.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4190.00"], "ok": {"$float": "4190.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["540"], "ok": {"$float": "540.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1510.00"], "ok": {"$float": "1510.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["274.00"], "ok": {"$float": "274.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["952.00"], "ok": {"$float": "952.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["87600.00"], "ok": {"$float": "87600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["456.00"], "ok": {"$float": "456.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9300.00"], "ok": {"$float": "9300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["595.00"], "ok": {"$float": "595.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1007.00"], "ok": {"$float": "1007.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3924.00"], "ok": {"$float": "3924.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["573.00"], "ok": {"$float": "573.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["348.00"], "ok": {"$float": "348.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2430.00"], "ok": {"$float": "2430.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3499.00"], "ok": {"$float": "3499.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2450.00"], "ok": {"$float": "2450.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8460.00"], "ok": {"$float": "8460.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["423.00"], "ok": {"$float": "423.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["34000.00"], "ok": {"$float": "34000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["50800.00"], "ok": {"$float": "50800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["264.00"], "ok": {"$float": "264.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1968.00"], "ok": {"$float": "1968.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["282.00"], "ok": {"$float": "282.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["184.00"], "ok": {"$float": "184.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["40800.00"], "ok": {"$float": "40800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["17470.00"], "ok": {"$float": "17470.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6816.00"], "ok": {"$float": "6816.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["784.00"], "ok": {"$float": "784.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["81600.00"], "ok": {"$float": "81600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["44800.00"], "ok": {"$float": "44800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["97.00"], "ok": {"$float": "97.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["34100.00"], "ok": {"$float": "34100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4920.00"], "ok": {"$float": "4920.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["210"], "ok": {"$float": "210.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["50760.00"], "ok": {"$float": "50760.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["791.00"], "ok": {"$float": "791.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6990.00"], "ok": {"$float": "6990.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["51750.00"], "ok": {"$float": "51750.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["325.00"], "ok": {"$float": "325.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["35700.00"], "ok": {"$float": "35700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["41"], "ok": {"$float": "41.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1047.00"], "ok": {"$float": "1047.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["147.00"], "ok": {"$float": "147.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["149.00"], "ok": {"$float": "149.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1088.00"], "ok": {"$float": "1088.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["254.00"], "ok": {"$float": "254.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3290.00"], "ok": {"$float": "3290.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["329.00"], "ok": {"$float": "329.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6348.00"], "ok": {"$float": "6348.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["818.00"], "ok": {"$float": "818.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["335.00"], "ok": {"$float": "335.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["160.00"], "ok": {"$float": "160.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["33000.00"], "ok": {"$float": "33000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["538.00"], "ok": {"$float": "538.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3130.00"], "ok": {"$float": "3130.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6880.00"], "ok": {"$float": "6880.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["52350.00"], "ok": {"$float": "52350.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["221.00"], "ok": {"$float": "221.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3090.00"], "ok": {"$float": "3090.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["303.00"], "ok": {"$float": "303.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5290.00"], "ok": {"$float": "5290.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["493.00"], "ok": {"$float": "493.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["21300.00"], "ok": {"$float": "21300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["29600.00"], "ok": {"$float": "29600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["632.00"], "ok": {"$float": "632.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["210.00"], "ok": {"$float": "210.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["726.00"], "ok": {"$float": "726.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["127.00"], "ok": {"$float": "127.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["28680.00"], "ok": {"$float": "28680.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18400.00"], "ok": {"$float": "18400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["20160.00"], "ok": {"$float": "20160.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["17600.00"], "ok": {"$float": "17600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["112.00"], "ok": {"$float": "112.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["460.00"], "ok": {"$float": "460.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3800.00"], "ok": {"$float": "3800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["380.00"], "ok": {"$float": "380.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["507.00"], "ok": {"$float": "507.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15600.00"], "ok": {"$float": "15600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6260.00"], "ok": {"$float": "6260.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["847.00"], "ok": {"$float": "847.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2710.00"], "ok": {"$float": "2710.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["28200.00"], "ok": {"$float": "28200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["887.00"], "ok": {"$float": "887.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["70000.00"], "ok": {"$float": "70000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18150.00"], "ok": {"$float": "18150.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["17350.00"], "ok": {"$float": "17350.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["353.00"], "ok": {"$float": "353.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["355.00"], "ok": {"$float": "355.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["239.00"], "ok": {"$float": "239.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2728.00"], "ok": {"$float": "2728.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["156.00"], "ok": {"$float": "156.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2999.00"], "ok": {"$float": "2999.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9210.00"], "ok": {"$float": "9210.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8112.00"], "ok": {"$float": "8112.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7450.00"], "ok": {"$float": "7450.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["41200.00"], "ok": {"$float": "41200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["19110.00"], "ok": {"$float": "19110.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3700.00"], "ok": {"$float": "3700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1332.00"], "ok": {"$float": "1332.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["318.00"], "ok": {"$float": "318.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9680.00"], "ok": {"$float": "9680.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5600.00"], "ok": {"$float": "5600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12510.00"], "ok": {"$float": "12510.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1251.00"], "ok": {"$float": "1251.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["16280.00"], "ok": {"$float": "16280.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1191.00"], "ok": {"$float": "1191.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4490.00"], "ok": {"$float": "4490.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6320.00"], "ok": {"$float": "6320.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12360.00"], "ok": {"$float": "12360.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9740.00"], "ok": {"$float": "9740.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9600.00"], "ok": {"$float": "9600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11952.00"], "ok": {"$float": "11952.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["330"], "ok": {"$float": "330.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["64"], "ok": {"$float": "64.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["194.00"], "ok": {"$float": "194.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["102.00"], "ok": {"$float": "102.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15840.00"], "ok": {"$float": "15840.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18"], "ok": {"$float": "18.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["360"], "ok": {"$float": "360.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["698.00"], "ok": {"$float": "698.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["862.00"], "ok": {"$float": "862.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1000"], "ok": {"$float": "1000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["160"], "ok": {"$float": "160.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["230.00"], "ok": {"$float": "230.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["443.00"], "ok": {"$float": "443.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4410.00"], "ok": {"$float": "4410.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["531.00"], "ok": {"$float": "531.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10290.00"], "ok": {"$float": "10290.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3752.00"], "ok": {"$float": "3752.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["36850.00"], "ok": {"$float": "36850.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["689.00"], "ok": {"$float": "689.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["37000.00"], "ok": {"$float": "37000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7900.00"], "ok": {"$float": "7900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["158.00"], "ok": {"$float": "158.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["162.00"], "ok": {"$float": "162.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["272.00"], "ok": {"$float": "272.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["608.00"], "ok": {"$float": "608.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["278.00"], "ok": {"$float": "278.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15400.00"], "ok": {"$float": "15400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["339.00"], "ok": {"$float": "339.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["33750.00"], "ok": {"$float": "33750.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["187.00"], "ok": {"$float": "187.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1090.00"], "ok": {"$float": "1090.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["109.00"], "ok": {"$float": "109.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["19900.00"], "ok": {"$float": "19900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["26240.00"], "ok": {"$float": "26240.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["641.00"], "ok": {"$float": "641.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7992.00"], "ok": {"$float": "7992.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["572.00"], "ok": {"$float": "572.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["273000.00"], "ok": {"$float": "273000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["23600.00"], "ok": {"$float": "23600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["150"], "ok": {"$float": "150.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["56100.00"], "ok": {"$float": "56100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["374.00"], "ok": {"$float": "374.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4250.00"], "ok": {"$float": "4250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8280.00"], "ok": {"$float": "8280.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1364.00"], "ok": {"$float": "1364.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["189.00"], "ok": {"$float": "189.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["417.00"], "ok": {"$float": "417.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["13260.00"], "ok": {"$float": "13260.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["442.00"], "ok": {"$float": "442.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11700.00"], "ok": {"$float": "11700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["985.00"], "ok": {"$float": "985.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["63000.00"], "ok": {"$float": "63000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["21400.00"], "ok": {"$float": "21400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2250.00"], "ok": {"$float": "2250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4900.00"], "ok": {"$float": "4900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["490.00"], "ok": {"$float": "490.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3760.00"], "ok": {"$float": "3760.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5220.00"], "ok": {"$float": "5220.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["522.00"], "ok": {"$float": "522.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2900.00"], "ok": {"$float": "2900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["372.00"], "ok": {"$float": "372.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["58"], "ok": {"$float": "58.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10350.00"], "ok": {"$float": "10350.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8230.00"], "ok": {"$float": "8230.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["823.00"], "ok": {"$float": "823.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["105.00"], "ok": {"$float": "105.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["29000.00"], "ok": {"$float": "29000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8570.00"], "ok": {"$float": "8570.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["857.00"], "ok": {"$float": "857.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["35280.00"], "ok": {"$float": "35280.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["0  10"], "ok": {"$float": "10.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1034.00"], "ok": {"$float": "1034.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["768.00"], "ok": {"$float": "768.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18300.00"], "ok": {"$float": "18300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["16920.00"], "ok": {"$float": "16920.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["564.00"], "ok": {"$float": "564.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["42300.00"], "ok": {"$float": "42300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15675.00"], "ok": {"$float": "15675.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8249.00"], "ok": {"$float": "8249.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2880.00"], "ok": {"$float": "2880.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["344.00"], "ok": {"$float": "344.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8920.00"], "ok": {"$float": "8920.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["160000.00"], "ok": {"$float": "160000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["045"], "ok": {"$float": "45.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["17060.00"], "ok": {"$float": "17060.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8080.00"], "ok": {"$float": "8080.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["02"], "ok": {"$float": "2.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1380.00"], "ok": {"$float": "1380.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9260.00"], "ok": {"$float": "9260.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["175000.00"], "ok": {"$float": "175000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7030.00"], "ok": {"$float": "7030.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["407.00"], "ok": {"$float": "407.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7272.00"], "ok": {"$float": "7272.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["783.00"], "ok": {"$float": "783.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["64400.00"], "ok": {"$float": "64400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["44700.00"], "ok": {"$float": "44700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1307.00"], "ok": {"$float": "1307.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["626.00"], "ok": {"$float": "626.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2772.00"], "ok": {"$float": "2772.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3750.00"], "ok": {"$float": "3750.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2475.00"], "ok": {"$float": "2475.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3864.00"], "ok": {"$float": "3864.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7520.00"], "ok": {"$float": "7520.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4650.00"], "ok": {"$float": "4650.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["0"], "ok": {"$float": "0.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["19620.00"], "ok": {"$float": "19620.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["27300.00"], "ok": {"$float": "27300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7320.00"], "ok": {"$float": "7320.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["59400.00"], "ok": {"$float": "59400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["528.00"], "ok": {"$float": "528.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["124.00"], "ok": {"$float": "124.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["73500.00"], "ok": {"$float": "73500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6650.00"], "ok": {"$float": "6650.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11"], "ok": {"$float": "11.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12750.00"], "ok": {"$float": "12750.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5092.00"], "ok": {"$float": "5092.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["216600.00"], "ok": {"$float": "216600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["496.00"], "ok": {"$float": "496.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["153.00"], "ok": {"$float": "153.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["31000.00"], "ok": {"$float": "31000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["19300.00"], "ok": {"$float": "19300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["426.00"], "ok": {"$float": "426.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["24750.00"], "ok": {"$float": "24750.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1010"], "ok": {"$float": "1010.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["199.00"], "ok": {"$float": "199.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["0  20"], "ok": {"$float": "20.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["390.00"], "ok": {"$float": "390.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1240.00"], "ok": {"$float": "1240.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["105900.00"], "ok": {"$float": "105900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6100.00"], "ok": {"$float": "6100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4032.00"], "ok": {"$float": "4032.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["77800.00"], "ok": {"$float": "77800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["110900.00"], "ok": {"$float": "110900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["39000.00"], "ok": {"$float": "39000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["78000.00"], "ok": {"$float": "78000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6372.00"], "ok": {"$float": "6372.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["245.00"], "ok": {"$float": "245.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15800.00"], "ok": {"$float": "15800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3100.00"], "ok": {"$float": "3100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5480.00"], "ok": {"$float": "5480.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["103500.00"], "ok": {"$float": "103500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4610.00"], "ok": {"$float": "4610.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7044.00"], "ok": {"$float": "7044.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1009.00"], "ok": {"$float": "1009.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1200.00"], "ok": {"$float": "1200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["w10"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["473.00"], "ok": {"$float": "473.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["708.00"], "ok": {"$float": "708.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3120.00"], "ok": {"$float": "3120.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1802.00"], "ok": {"$float": "1802.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["816.00"], "ok": {"$float": "816.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1400.00"], "ok": {"$float": "1400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12600.00"], "ok": {"$float": "12600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4680.00"], "ok": {"$float": "4680.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["284.00"], "ok": {"$float": "284.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["189"], "ok": {"$float": "189.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["14900.00"], "ok": {"$float": "14900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["150.00"], "ok": {"$float": "150.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4928.00"], "ok": {"$float": "4928.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4990.00"], "ok": {"$float": "4990.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1712.00"], "ok": {"$float": "1712.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["41250.00"], "ok": {"$float": "41250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8740.00"], "ok": {"$float": "8740.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["874.00"], "ok": {"$float": "874.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["u20"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["77700.00"], "ok": {"$float": "77700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3610.00"], "ok": {"$float": "3610.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["25410.00"], "ok": {"$float": "25410.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1220.00"], "ok": {"$float": "1220.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["122.00"], "ok": {"$float": "122.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["219.00"], "ok": {"$float": "219.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3944.00"], "ok": {"$float": "3944.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\\30"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["22600.00"], "ok": {"$float": "22600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["16450.00"], "ok": {"$float": "16450.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6640.00"], "ok": {"$float": "6640.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["332.00"], "ok": {"$float": "332.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9370.00"], "ok": {"$float": "9370.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["28410.00"], "ok": {"$float": "28410.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["400"], "ok": {"$float": "400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["703.00"], "ok": {"$float": "703.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["322.00"], "ok": {"$float": "322.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["143.00"], "ok": {"$float": "143.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["631.00"], "ok": {"$float": "631.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3282.00"], "ok": {"$float": "3282.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["32"], "ok": {"$float": "32.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10850.00"], "ok": {"$float": "10850.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9192.00"], "ok": {"$float": "9192.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7650.00"], "ok": {"$float": "7650.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["386.00"], "ok": {"$float": "386.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7700.00"], "ok": {"$float": "7700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["256.00"], "ok": {"$float": "256.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6312.00"], "ok": {"$float": "6312.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3990.00"], "ok": {"$float": "3990.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["25860.00"], "ok": {"$float": "25860.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["300"], "ok": {"$float": "300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["93000.00"], "ok": {"$float": "93000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["35200.00"], "ok": {"$float": "35200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["222.00"], "ok": {"$float": "222.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3930.00"], "ok": {"$float": "3930.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["963.00"], "ok": {"$float": "963.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["19680.00"], "ok": {"$float": "19680.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["656.00"], "ok": {"$float": "656.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["16160.00"], "ok": {"$float": "16160.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["808.00"], "ok": {"$float": "808.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["22660.00"], "ok": {"$float": "22660.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["45500.00"], "ok": {"$float": "45500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["20970.00"], "ok": {"$float": "20970.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u001b50"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18800.00"], "ok": {"$float": "18800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7020.00"], "ok": {"$float": "7020.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10240.00"], "ok": {"$float": "10240.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6250.00"], "ok": {"$float": "6250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["236.00"], "ok": {"$float": "236.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["233.00"], "ok": {"$float": "233.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10050.00"], "ok": {"$float": "10050.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["39"], "ok": {"$float": "39.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2348.00"], "ok": {"$float": "2348.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["29550.00"], "ok": {"$float": "29550.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["451.00"], "ok": {"$float": "451.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["39960.00"], "ok": {"$float": "39960.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11120.00"], "ok": {"$float": "11120.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["472.00"], "ok": {"$float": "472.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2490.00"], "ok": {"$float": "2490.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2980.00"], "ok": {"$float": "2980.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8890.00"], "ok": {"$float": "8890.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["130000.00"], "ok": {"$float": "130000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7290.00"], "ok": {"$float": "7290.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1848.00"], "ok": {"$float": "1848.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["43020.00"], "ok": {"$float": "43020.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["477.00"], "ok": {"$float": "477.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15280.00"], "ok": {"$float": "15280.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["547.00"], "ok": {"$float": "547.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6276.00"], "ok": {"$float": "6276.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["523.00"], "ok": {"$float": "523.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u00044"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["379.00"], "ok": {"$float": "379.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["14995.00"], "ok": {"$float": "14995.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["23500.00"], "ok": {"$float": "23500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["29300.00"], "ok": {"$float": "29300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8650.00"], "ok": {"$float": "8650.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1053.00"], "ok": {"$float": "1053.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7600.00"], "ok": {"$float": "7600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11300.00"], "ok": {"$float": "11300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["920"], "ok": {"$float": "920.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["688.00"], "ok": {"$float": "688.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["737.00"], "ok": {"$float": "737.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2672.00"], "ok": {"$float": "2672.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2010.00"], "ok": {"$float": "2010.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["216000.00"], "ok": {"$float": "216000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["289.00"], "ok": {"$float": "289.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["155.00"], "ok": {"$float": "155.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9250.00"], "ok": {"$float": "9250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["785.00"], "ok": {"$float": "785.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["925.00"], "ok": {"$float": "925.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["55450.00"], "ok": {"$float": "55450.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["819.00"], "ok": {"$float": "819.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["213.00"], "ok": {"$float": "213.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["234.00"], "ok": {"$float": "234.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["14200.00"], "ok": {"$float": "14200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9060.00"], "ok": {"$float": "9060.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2840.00"], "ok": {"$float": "2840.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18660.00"], "ok": {"$float": "18660.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["622.00"], "ok": {"$float": "622.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["600"], "ok": {"$float": "600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["99"], "ok": {"$float": "99.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["96600.00"], "ok": {"$float": "96600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["14850.00"], "ok": {"$float": "14850.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["57000.00"], "ok": {"$float": "57000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3540.00"], "ok": {"$float": "3540.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3510.00"], "ok": {"$float": "3510.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["27500.00"], "ok": {"$float": "27500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u00135"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u001a20"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["179.00"], "ok": {"$float": "179.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["42600.00"], "ok": {"$float": "42600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4590.00"], "ok": {"$float": "4590.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["459.00"], "ok": {"$float": "459.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1528.00"], "ok": {"$float": "1528.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9648.00"], "ok": {"$float": "9648.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["40.00"], "ok": {"$float": "40.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["61200.00"], "ok": {"$float": "61200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1085.00"], "ok": {"$float": "1085.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1922.00"], "ok": {"$float": "1922.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["116.00"], "ok": {"$float": "116.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["13110.00"], "ok": {"$float": "13110.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1311.00"], "ok": {"$float": "1311.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3040.00"], "ok": {"$float": "3040.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12800.00"], "ok": {"$float": "12800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["189000.00"], "ok": {"$float": "189000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["36600.00"], "ok": {"$float": "36600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["317.90"], "ok": 317.9, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9280.00"], "ok": {"$float": "9280.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6516.00"], "ok": {"$float": "6516.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1666.00"], "ok": {"$float": "1666.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["484.00"], "ok": {"$float": "484.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5760.00"], "ok": {"$float": "5760.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["662.00"], "ok": {"$float": "662.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["146.00"], "ok": {"$float": "146.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4600.00"], "ok": {"$float": "4600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["29"], "ok": {"$float": "29.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3110.00"], "ok": {"$float": "3110.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7488.00"], "ok": {"$float": "7488.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["38300.00"], "ok": {"$float": "38300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u0004\u001b10"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3999.00"], "ok": {"$float": "3999.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3890.00"], "ok": {"$float": "3890.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["692.00"], "ok": {"$float": "692.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4070.00"], "ok": {"$float": "4070.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["26250.00"], "ok": {"$float": "26250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["718.00"], "ok": {"$float": "718.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["364.00"], "ok": {"$float": "364.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1950.00"], "ok": {"$float": "1950.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["21150.00"], "ok": {"$float": "21150.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["14610.00"], "ok": {"$float": "14610.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["487.00"], "ok": {"$float": "487.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3360.00"], "ok": {"$float": "3360.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3870.00"], "ok": {"$float": "3870.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5050.00"], "ok": {"$float": "5050.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18900.00"], "ok": {"$float": "18900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["90000.00"], "ok": {"$float": "90000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7584.00"], "ok": {"$float": "7584.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12520.00"], "ok": {"$float": "12520.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u000410"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["17480.00"], "ok": {"$float": "17480.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15750.00"], "ok": {"$float": "15750.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["525.00"], "ok": {"$float": "525.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["43560.00"], "ok": {"$float": "43560.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["311.00"], "ok": {"$float": "311.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4660.00"], "ok": {"$float": "4660.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["60480.00"], "ok": {"$float": "60480.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5952.00"], "ok": {"$float": "5952.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["923.00"], "ok": {"$float": "923.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["14950.00"], "ok": {"$float": "14950.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4560.00"], "ok": {"$float": "4560.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["57500.00"], "ok": {"$float": "57500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6830.00"], "ok": {"$float": "6830.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["520"], "ok": {"$float": "520.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12320.00"], "ok": {"$float": "12320.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5660.00"], "ok": {"$float": "5660.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["283.00"], "ok": {"$float": "283.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10370.00"], "ok": {"$float": "10370.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["14800.00"], "ok": {"$float": "14800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["26460.00"], "ok": {"$float": "26460.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3880.00"], "ok": {"$float": "3880.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["45300.00"], "ok": {"$float": "45300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5090.00"], "ok": {"$float": "5090.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["509.00"], "ok": {"$float": "509.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1470.00"], "ok": {"$float": "1470.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["947.00"], "ok": {"$float": "947.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1273.00"], "ok": {"$float": "1273.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["494.00"], "ok": {"$float": "494.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9810.00"], "ok": {"$float": "9810.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["28320.00"], "ok": {"$float": "28320.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["45400.00"], "ok": {"$float": "45400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["23100.00"], "ok": {"$float": "23100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["45000.00"], "ok": {"$float": "45000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["916.00"], "ok": {"$float": "916.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["47000.00"], "ok": {"$float": "47000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["381.00"], "ok": {"$float": "381.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5390.00"], "ok": {"$float": "5390.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1840.00"], "ok": {"$float": "1840.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1960.00"], "ok": {"$float": "1960.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["55500.00"], "ok": {"$float": "55500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["13600.00"], "ok": {"$float": "13600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["482.00"], "ok": {"$float": "482.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4464.00"], "ok": {"$float": "4464.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["558.00"], "ok": {"$float": "558.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2750.00"], "ok": {"$float": "2750.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6464.00"], "ok": {"$float": "6464.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["916.30"], "ok": 916.3, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3660.00"], "ok": {"$float": "3660.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["20300.00"], "ok": {"$float": "20300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2625.00"], "ok": {"$float": "2625.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["38900.00"], "ok": {"$float": "38900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["21200.00"], "ok": {"$float": "21200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15560.00"], "ok": {"$float": "15560.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["981.00"], "ok": {"$float": "981.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8220.00"], "ok": {"$float": "8220.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18240.00"], "ok": {"$float": "18240.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["22320.00"], "ok": {"$float": "22320.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2816.00"], "ok": {"$float": "2816.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["378.00"], "ok": {"$float": "378.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7384.00"], "ok": {"$float": "7384.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["250"], "ok": {"$float": "250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7120.00"], "ok": {"$float": "7120.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["230"], "ok": {"$float": "230.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["72"], "ok": {"$float": "72.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["102300.00"], "ok": {"$float": "102300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2330.00"], "ok": {"$float": "2330.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1200"], "ok": {"$float": "1200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["398.00"], "ok": {"$float": "398.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["388.00"], "ok": {"$float": "388.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["663.00"], "ok": {"$float": "663.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1348.00"], "ok": {"$float": "1348.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11832.00"], "ok": {"$float": "11832.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["796.00"], "ok": {"$float": "796.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["27630.00"], "ok": {"$float": "27630.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9480.00"], "ok": {"$float": "9480.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["26220.00"], "ok": {"$float": "26220.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["436.00"], "ok": {"$float": "436.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1588.00"], "ok": {"$float": "1588.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["B30"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9440.00"], "ok": {"$float": "9440.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9990.00"], "ok": {"$float": "9990.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["761.00"], "ok": {"$float": "761.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9340.00"], "ok": {"$float": "9340.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6800.00"], "ok": {"$float": "6800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["29800.00"], "ok": {"$float": "29800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7250.00"], "ok": {"$float": "7250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6400.00"], "ok": {"$float": "6400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12820.00"], "ok": {"$float": "12820.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["548.00"], "ok": {"$float": "548.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["32200.00"], "ok": {"$float": "32200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["36500.00"], "ok": {"$float": "36500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["14250.00"], "ok": {"$float": "14250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["115000.00"], "ok": {"$float": "115000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6580.00"], "ok": {"$float": "6580.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2300.00"], "ok": {"$float": "2300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2670.00"], "ok": {"$float": "2670.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7270.00"], "ok": {"$float": "7270.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2584.00"], "ok": {"$float": "2584.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["21900.00"], "ok": {"$float": "21900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["114.00"], "ok": {"$float": "114.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4160.00"], "ok": {"$float": "4160.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u000510"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1680.00"], "ok": {"$float": "1680.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11400.00"], "ok": {"$float": "11400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u001b10"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["23"], "ok": {"$float": "23.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8625.00"], "ok": {"$float": "8625.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["22200.00"], "ok": {"$float": "22200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["111.00"], "ok": {"$float": "111.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["700000.00"], "ok": {"$float": "700000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3070.00"], "ok": {"$float": "3070.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["307.00"], "ok": {"$float": "307.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8880.00"], "ok": {"$float": "8880.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u000620"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8240.00"], "ok": {"$float": "8240.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4230.00"], "ok": {"$float": "4230.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["23976.00"], "ok": {"$float": "23976.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7300.00"], "ok": {"$float": "7300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["730.00"], "ok": {"$float": "730.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["165000.00"], "ok": {"$float": "165000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1244.00"], "ok": {"$float": "1244.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["36270.00"], "ok": {"$float": "36270.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7260.00"], "ok": {"$float": "7260.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["21100.00"], "ok": {"$float": "21100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["510.00"], "ok": {"$float": "510.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4240.00"], "ok": {"$float": "4240.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["51700.00"], "ok": {"$float": "51700.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1290.00"], "ok": {"$float": "1290.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11670.00"], "ok": {"$float": "11670.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6900.00"], "ok": {"$float": "6900.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1149.00"], "ok": {"$float": "1149.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11800.00"], "ok": {"$float": "11800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15120.00"], "ok": {"$float": "15120.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2952.00"], "ok": {"$float": "2952.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["11190.00"], "ok": {"$float": "11190.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["70"], "ok": {"$float": "70.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6870.00"], "ok": {"$float": "6870.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1133.00"], "ok": {"$float": "1133.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4150.00"], "ok": {"$float": "4150.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1041.00"], "ok": {"$float": "1041.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4092.00"], "ok": {"$float": "4092.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6750.00"], "ok": {"$float": "6750.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6130.00"], "ok": {"$float": "6130.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["384.00"], "ok": {"$float": "384.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["20350.00"], "ok": {"$float": "20350.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["601"], "ok": {"$float": "601.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["712.00"], "ok": {"$float": "712.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["121"], "ok": {"$float": "121.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["105000.00"], "ok": {"$float": "105000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["4890.00"], "ok": {"$float": "4890.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["220"], "ok": {"$float": "220.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8670.00"], "ok": {"$float": "8670.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8360.00"], "ok": {"$float": "8360.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["80800.00"], "ok": {"$float": "80800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["46250.00"], "ok": {"$float": "46250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3280.00"], "ok": {"$float": "3280.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7888.00"], "ok": {"$float": "7888.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["218.00"], "ok": {"$float": "218.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2240.00"], "ok": {"$float": "2240.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["491.00"], "ok": {"$float": "491.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["217600.00"], "ok": {"$float": "217600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["33500.00"], "ok": {"$float": "33500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["17200.00"], "ok": {"$float": "17200.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["33600.00"], "ok": {"$float": "33600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["722.00"], "ok": {"$float": "722.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["20680.00"], "ok": {"$float": "20680.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3850.00"], "ok": {"$float": "3850.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["59600.00"], "ok": {"$float": "59600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["501.00"], "ok": {"$float": "501.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3380.00"], "ok": {"$float": "3380.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15500.00"], "ok": {"$float": "15500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["5210.00"], "ok": {"$float": "5210.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["9270.00"], "ok": {"$float": "9270.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["392.00"], "ok": {"$float": "392.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7348.00"], "ok": {"$float": "7348.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1837.00"], "ok": {"$float": "1837.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["44300.00"], "ok": {"$float": "44300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["52000.00"], "ok": {"$float": "52000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["14320.00"], "ok": {"$float": "14320.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["716.00"], "ok": {"$float": "716.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["25400.00"], "ok": {"$float": "25400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["18780.00"], "ok": {"$float": "18780.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1350.00"], "ok": {"$float": "1350.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["37400.00"], "ok": {"$float": "37400.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7330.00"], "ok": {"$float": "7330.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["733.00"], "ok": {"$float": "733.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8140.00"], "ok": {"$float": "8140.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["1810.00"], "ok": {"$float": "1810.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10800.00"], "ok": {"$float": "10800.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["376.00"], "ok": {"$float": "376.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2785.00"], "ok": {"$float": "2785.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["557.00"], "ok": {"$float": "557.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10450.00"], "ok": {"$float": "10450.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["358.00"], "ok": {"$float": "358.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["410"], "ok": {"$float": "410.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["425.00"], "ok": {"$float": "425.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["108000.00"], "ok": {"$float": "108000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["15240.00"], "ok": {"$float": "15240.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["508.00"], "ok": {"$float": "508.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["2180.00"], "ok": {"$float": "2180.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["21250.00"], "ok": {"$float": "21250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["0   1"], "ok": {"$float": "1.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["480"], "ok": {"$float": "480.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["17300.00"], "ok": {"$float": "17300.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["32500.00"], "ok": {"$float": "32500.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["101"], "ok": {"$float": "101.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["\u000420"], "ok": null, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7940.00"], "ok": {"$float": "7940.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3050.00"], "ok": {"$float": "3050.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["449.00"], "ok": {"$float": "449.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["228.00"], "ok": {"$float": "228.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["725.00"], "ok": {"$float": "725.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["3670.00"], "ok": {"$float": "3670.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["12480.00"], "ok": {"$float": "12480.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["682.00"], "ok": {"$float": "682.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["142"], "ok": {"$float": "142.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["98000.00"], "ok": {"$float": "98000.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["17250.00"], "ok": {"$float": "17250.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["17100.00"], "ok": {"$float": "17100.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["8840.00"], "ok": {"$float": "8840.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10600.00"], "ok": {"$float": "10600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["7480.00"], "ok": {"$float": "7480.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["6540.00"], "ok": {"$float": "6540.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["10080.00"], "ok": {"$float": "10080.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}
+{"fn": "parse_qty", "args": ["20600.00"], "ok": {"$float": "20600.0"}, "post": true,"from":{"source":"tests","file":"app\\seed\\real_data.py","line":408}}

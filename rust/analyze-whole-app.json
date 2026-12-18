@@ -1,0 +1,2571 @@
+﻿{
+  "schema": "rust-anything/analyze@1",
+  "language": "python",
+  "summary": {
+    "packages": 1,
+    "source_files": 74,
+    "test_files": 3,
+    "ui_files": 0,
+    "loc": 18386,
+    "units": 17,
+    "ready": 3,
+    "caution": 8,
+    "blocked": 6,
+    "keep": 0,
+    "parse_errors": 0
+  },
+  "packages": [
+    {
+      "name": "root",
+      "dir": "",
+      "order": 1,
+      "runtime": "portable",
+      "workspace_deps": [],
+      "test_files": 3,
+      "units": [
+        "backend/",
+        "backend/app/",
+        "backend/app/api/",
+        "backend/app/core/",
+        "backend/app/database/",
+        "backend/app/ml/",
+        "backend/app/schemas/",
+        "backend/app/seed/",
+        "backend/app/services/",
+        "desktop/",
+        "desktop/app/",
+        "desktop/app/components/",
+        "desktop/app/core/",
+        "desktop/app/pages/",
+        "graphify-out/",
+        "packaging/",
+        "scripts/"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "backend/",
+      "package": "root",
+      "files": [
+        "backend/run.py"
+      ],
+      "loc": 16,
+      "wave": 0,
+      "readiness": 92,
+      "status": "blocked",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "uvicorn"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 55,
+      "exports": 1,
+      "bridgeable": 0,
+      "parse_errors": 0,
+      "notes": [
+        "`uvicorn` has no Rust equivalent.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "backend/app/",
+      "package": "root",
+      "files": [
+        "backend/app/__init__.py",
+        "backend/app/main.py"
+      ],
+      "loc": 163,
+      "wave": 0,
+      "readiness": 79,
+      "status": "blocked",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "backend/app/main.py:60",
+            "backend/app/main.py:146",
+            "backend/app/main.py:155"
+          ]
+        },
+        {
+          "risk": "generators",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "backend/app/main.py:78"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "backend/app/main.py:49",
+            "backend/app/main.py:69",
+            "backend/app/main.py:124"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "fastapi",
+        "sqlalchemy"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.6,
+      "priority": 58,
+      "exports": 5,
+      "bridgeable": 0,
+      "parse_errors": 0,
+      "notes": [
+        "`fastapi` has no Rust equivalent.",
+        "7 imports use aliases or virtual modules and were not followed."
+      ]
+    },
+    {
+      "id": "backend/app/api/",
+      "package": "root",
+      "files": [
+        "backend/app/api/__init__.py",
+        "backend/app/api/activity.py",
+        "backend/app/api/auth.py",
+        "backend/app/api/dashboard.py",
+        "backend/app/api/imports.py",
+        "backend/app/api/inventory.py",
+        "backend/app/api/medicines.py",
+        "backend/app/api/predictions.py",
+        "backend/app/api/procurement.py",
+        "backend/app/api/reports.py",
+        "backend/app/api/sales.py",
+        "backend/app/api/settings.py",
+        "backend/app/api/users.py",
+        "backend/app/api/weather.py"
+      ],
+      "loc": 2276,
+      "wave": 0,
+      "readiness": 0,
+      "status": "blocked",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 9,
+          "samples": [
+            "backend/app/api/imports.py:308",
+            "backend/app/api/imports.py:309",
+            "backend/app/api/predictions.py:237"
+          ]
+        },
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 7,
+          "samples": [
+            "backend/app/api/imports.py:96",
+            "backend/app/api/imports.py:277",
+            "backend/app/api/predictions.py:187"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 14,
+          "samples": [
+            "backend/app/api/imports.py:89",
+            "backend/app/api/imports.py:105",
+            "backend/app/api/inventory.py:22"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 6,
+          "samples": [
+            "backend/app/api/imports.py:232",
+            "backend/app/api/imports.py:243",
+            "backend/app/api/settings.py:219"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "backend/app/api/activity.py:44",
+            "backend/app/api/imports.py:394",
+            "backend/app/api/inventory.py:106"
+          ]
+        },
+        {
+          "risk": "shared-state",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "backend/app/api/settings.py:232"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 91,
+          "samples": [
+            "backend/app/api/activity.py:80",
+            "backend/app/api/auth.py:36",
+            "backend/app/api/auth.py:42"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 34,
+          "samples": [
+            "backend/app/api/dashboard.py:20",
+            "backend/app/api/dashboard.py:21",
+            "backend/app/api/imports.py:105"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 11,
+          "samples": [
+            "backend/app/api/auth.py:44",
+            "backend/app/api/imports.py:246",
+            "backend/app/api/imports.py:307"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "fastapi",
+        "httpx",
+        "pandas",
+        "sqlalchemy"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 3.3,
+      "priority": 18,
+      "exports": 82,
+      "bridgeable": 7,
+      "parse_errors": 0,
+      "notes": [
+        "`fastapi` has no Rust equivalent.",
+        "81 imports use aliases or virtual modules and were not followed."
+      ]
+    },
+    {
+      "id": "backend/app/core/",
+      "package": "root",
+      "files": [
+        "backend/app/core/__init__.py",
+        "backend/app/core/config.py",
+        "backend/app/core/deps.py",
+        "backend/app/core/security.py"
+      ],
+      "loc": 146,
+      "wave": 0,
+      "readiness": 69,
+      "status": "blocked",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "backend/app/core/config.py:60"
+          ]
+        },
+        {
+          "risk": "shared-state",
+          "severity": "medium",
+          "count": 10,
+          "samples": [
+            "backend/app/core/config.py:23",
+            "backend/app/core/config.py:25",
+            "backend/app/core/config.py:26"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 6,
+          "samples": [
+            "backend/app/core/deps.py:24",
+            "backend/app/core/deps.py:28",
+            "backend/app/core/deps.py:30"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "backend/app/core/config.py:43",
+            "backend/app/core/security.py:18",
+            "backend/app/core/security.py:41"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "backend/app/core/security.py:40"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "dotenv",
+        "fastapi",
+        "jwt",
+        "sqlalchemy"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.7,
+      "priority": 53,
+      "exports": 6,
+      "bridgeable": 6,
+      "parse_errors": 0,
+      "notes": [
+        "`fastapi` has no Rust equivalent.",
+        "1 PyPI dependency not in the crate table: check it by hand.",
+        "4 imports use aliases or virtual modules and were not followed."
+      ]
+    },
+    {
+      "id": "backend/app/database/",
+      "package": "root",
+      "files": [
+        "backend/app/database/__init__.py",
+        "backend/app/database/database.py"
+      ],
+      "loc": 46,
+      "wave": 0,
+      "readiness": 91,
+      "status": "caution",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "backend/app/database/database.py:47"
+          ]
+        },
+        {
+          "risk": "generators",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "backend/app/database/database.py:60"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "backend/app/database/database.py:24"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "backend/app/database/database.py:12"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "backend/app/database/database.py:59"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "sqlalchemy"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 4.3,
+      "priority": 67,
+      "exports": 3,
+      "bridgeable": 0,
+      "parse_errors": 0,
+      "notes": [
+        "No export can be bridged: `ensure_schema` stays in Python: returns nothing: the recording only compares return values, so a port that does nothing would pass. Porting it means adding a data-only function, an API change.",
+        "1 import uses aliases or virtual modules and was not followed."
+      ]
+    },
+    {
+      "id": "backend/app/ml/",
+      "package": "root",
+      "files": [
+        "backend/app/ml/__init__.py",
+        "backend/app/ml/features.py",
+        "backend/app/ml/service.py",
+        "backend/app/ml/trainer.py"
+      ],
+      "loc": 636,
+      "wave": 0,
+      "readiness": 58,
+      "status": "ready",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 4,
+          "samples": [
+            "backend/app/ml/features.py:189",
+            "backend/app/ml/features.py:191",
+            "backend/app/ml/trainer.py:136"
+          ]
+        },
+        {
+          "risk": "array-parameters",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "backend/app/ml/features.py:220",
+            "backend/app/ml/trainer.py:75"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 6,
+          "samples": [
+            "backend/app/ml/features.py:52",
+            "backend/app/ml/service.py:31",
+            "backend/app/ml/service.py:34"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "backend/app/ml/features.py:33"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 11,
+          "samples": [
+            "backend/app/ml/features.py:43",
+            "backend/app/ml/features.py:118",
+            "backend/app/ml/features.py:221"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 6,
+          "samples": [
+            "backend/app/ml/features.py:62",
+            "backend/app/ml/features.py:122",
+            "backend/app/ml/features.py:149"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "numpy",
+        "pandas",
+        "sklearn",
+        "sqlalchemy"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 4.1,
+      "priority": 48,
+      "exports": 20,
+      "bridgeable": 16,
+      "parse_errors": 0,
+      "notes": [
+        "7 imports use aliases or virtual modules and were not followed."
+      ]
+    },
+    {
+      "id": "backend/app/schemas/",
+      "package": "root",
+      "files": [
+        "backend/app/schemas/__init__.py",
+        "backend/app/schemas/schemas.py"
+      ],
+      "loc": 164,
+      "wave": 0,
+      "readiness": 86,
+      "status": "caution",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 26,
+          "samples": [
+            "backend/app/schemas/schemas.py:10",
+            "backend/app/schemas/schemas.py:16",
+            "backend/app/schemas/schemas.py:21"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 31,
+          "samples": [
+            "backend/app/schemas/schemas.py:26",
+            "backend/app/schemas/schemas.py:36",
+            "backend/app/schemas/schemas.py:42"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "backend/app/schemas/schemas.py:114"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "pydantic"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 60,
+      "exports": 26,
+      "bridgeable": 0,
+      "parse_errors": 0,
+      "notes": [
+        "No export can be bridged as it is: `bridge` names each export's reason; porting means an API change.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "backend/app/seed/",
+      "package": "root",
+      "files": [
+        "backend/app/seed/__init__.py",
+        "backend/app/seed/daily_sales.py",
+        "backend/app/seed/real_data.py"
+      ],
+      "loc": 1128,
+      "wave": 0,
+      "readiness": 6,
+      "status": "blocked",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 28,
+          "samples": [
+            "backend/app/seed/daily_sales.py:62",
+            "backend/app/seed/daily_sales.py:71",
+            "backend/app/seed/daily_sales.py:72"
+          ]
+        },
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 4,
+          "samples": [
+            "backend/app/seed/daily_sales.py:73",
+            "backend/app/seed/daily_sales.py:143",
+            "backend/app/seed/daily_sales.py:152"
+          ]
+        },
+        {
+          "risk": "regex-syntax",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "backend/app/seed/daily_sales.py:47",
+            "backend/app/seed/daily_sales.py:58",
+            "backend/app/seed/daily_sales.py:104"
+          ]
+        },
+        {
+          "risk": "dynamic-code",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "backend/app/seed/daily_sales.py:277"
+          ]
+        },
+        {
+          "risk": "shared-state",
+          "severity": "medium",
+          "count": 7,
+          "samples": [
+            "backend/app/seed/daily_sales.py:271",
+            "backend/app/seed/daily_sales.py:272",
+            "backend/app/seed/daily_sales.py:274"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "backend/app/seed/daily_sales.py:135",
+            "backend/app/seed/real_data.py:224",
+            "backend/app/seed/real_data.py:313"
+          ]
+        },
+        {
+          "risk": "generators",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "backend/app/seed/daily_sales.py:96",
+            "backend/app/seed/daily_sales.py:123"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "backend/app/seed/daily_sales.py:284"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "backend/app/seed/daily_sales.py:284"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 19,
+          "samples": [
+            "backend/app/seed/daily_sales.py:50",
+            "backend/app/seed/daily_sales.py:61",
+            "backend/app/seed/daily_sales.py:70"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 17,
+          "samples": [
+            "backend/app/seed/daily_sales.py:45",
+            "backend/app/seed/daily_sales.py:56",
+            "backend/app/seed/daily_sales.py:126"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "backend/app/seed/real_data.py:204",
+            "backend/app/seed/real_data.py:779"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "pandas",
+        "sqlalchemy"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 7.5,
+      "priority": 26,
+      "exports": 23,
+      "bridgeable": 19,
+      "parse_errors": 0,
+      "notes": [
+        "Uses dynamic code (eval, code built at runtime or computed imports).",
+        "9 imports use aliases or virtual modules and were not followed."
+      ]
+    },
+    {
+      "id": "backend/app/services/",
+      "package": "root",
+      "files": [
+        "backend/app/services/__init__.py",
+        "backend/app/services/activity_service.py",
+        "backend/app/services/dashboard_service.py",
+        "backend/app/services/export_service.py",
+        "backend/app/services/inventory_service.py",
+        "backend/app/services/procurement_service.py",
+        "backend/app/services/reports_service.py",
+        "backend/app/services/settings_service.py"
+      ],
+      "loc": 1050,
+      "wave": 0,
+      "readiness": 30,
+      "status": "blocked",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 8,
+          "samples": [
+            "backend/app/services/dashboard_service.py:74",
+            "backend/app/services/dashboard_service.py:122",
+            "backend/app/services/reports_service.py:90"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "backend/app/services/export_service.py:309",
+            "backend/app/services/reports_service.py:138",
+            "backend/app/services/settings_service.py:20"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "backend/app/services/export_service.py:117",
+            "backend/app/services/export_service.py:292"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 18,
+          "samples": [
+            "backend/app/services/activity_service.py:11",
+            "backend/app/services/activity_service.py:14",
+            "backend/app/services/activity_service.py:15"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 8,
+          "samples": [
+            "backend/app/services/dashboard_service.py:26",
+            "backend/app/services/export_service.py:48",
+            "backend/app/services/export_service.py:97"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "backend/app/services/procurement_service.py:103",
+            "backend/app/services/reports_service.py:50",
+            "backend/app/services/reports_service.py:55"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "fastapi",
+        "openpyxl",
+        "pandas",
+        "reportlab",
+        "sqlalchemy"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 7.6,
+      "priority": 41,
+      "exports": 23,
+      "bridgeable": 20,
+      "parse_errors": 0,
+      "notes": [
+        "`fastapi` has no Rust equivalent.",
+        "2 PyPI dependencies not in the crate table: check them by hand.",
+        "19 imports use aliases or virtual modules and were not followed."
+      ]
+    },
+    {
+      "id": "desktop/",
+      "package": "root",
+      "files": [
+        "desktop/run.py"
+      ],
+      "loc": 98,
+      "wave": 1,
+      "readiness": 82,
+      "status": "caution",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "shared-state",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "desktop/run.py:27",
+            "desktop/run.py:40",
+            "desktop/run.py:57"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "desktop/run.py:63",
+            "desktop/run.py:100"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 5,
+          "samples": [
+            "desktop/run.py:23",
+            "desktop/run.py:29",
+            "desktop/run.py:68"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "desktop/run.py:70"
+          ]
+        }
+      ],
+      "internal_deps": [
+        "desktop/app/",
+        "desktop/app/core/"
+      ],
+      "workspace_deps": [],
+      "external_deps": [
+        "pyside2",
+        "pyside6"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 59,
+      "exports": 1,
+      "bridgeable": 0,
+      "parse_errors": 0,
+      "notes": [
+        "No export can be bridged: `main` stays in Python: a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves. Porting it means adding a data-only function, an API change.",
+        "2 PyPI dependencies not in the crate table: check them by hand.",
+        "Check the runtime boundary with `desktop/app/`, `desktop/app/core/` before porting."
+      ]
+    },
+    {
+      "id": "desktop/app/",
+      "package": "root",
+      "files": [
+        "desktop/app/__init__.py",
+        "desktop/app/main.py"
+      ],
+      "loc": 528,
+      "wave": 0,
+      "readiness": 56,
+      "status": "caution",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "monkeypatching",
+          "severity": "high",
+          "count": 12,
+          "samples": [
+            "desktop/app/main.py:423",
+            "desktop/app/main.py:445",
+            "desktop/app/main.py:447"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "desktop/app/main.py:173",
+            "desktop/app/main.py:182",
+            "desktop/app/main.py:268"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "desktop/app/main.py:79",
+            "desktop/app/main.py:302"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "desktop/app/main.py:194"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 5,
+          "samples": [
+            "desktop/app/main.py:88",
+            "desktop/app/main.py:308",
+            "desktop/app/main.py:321"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "desktop/app/main.py:513",
+            "desktop/app/main.py:529"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "pyside6",
+        "requests"
+      ],
+      "direct_tests": 0,
+      "fan_in": 1,
+      "density": 0.2,
+      "priority": 46,
+      "exports": 2,
+      "bridgeable": 0,
+      "parse_errors": 0,
+      "notes": [
+        "No export can be bridged as it is: `bridge` names each export's reason; porting means an API change.",
+        "1 PyPI dependency not in the crate table: check it by hand.",
+        "19 imports use aliases or virtual modules and were not followed."
+      ]
+    },
+    {
+      "id": "desktop/app/components/",
+      "package": "root",
+      "files": [
+        "desktop/app/components/__init__.py",
+        "desktop/app/components/charts.py",
+        "desktop/app/components/dialogs.py",
+        "desktop/app/components/layout.py",
+        "desktop/app/components/widgets.py"
+      ],
+      "loc": 3474,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 17,
+          "samples": [
+            "desktop/app/components/charts.py:67",
+            "desktop/app/components/charts.py:68",
+            "desktop/app/components/charts.py:159"
+          ]
+        },
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "desktop/app/components/charts.py:325",
+            "desktop/app/components/charts.py:512"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 50,
+          "samples": [
+            "desktop/app/components/charts.py:75",
+            "desktop/app/components/charts.py:118",
+            "desktop/app/components/charts.py:188"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 41,
+          "samples": [
+            "desktop/app/components/charts.py:83",
+            "desktop/app/components/charts.py:139",
+            "desktop/app/components/charts.py:229"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 13,
+          "samples": [
+            "desktop/app/components/charts.py:320",
+            "desktop/app/components/charts.py:507",
+            "desktop/app/components/charts.py:761"
+          ]
+        },
+        {
+          "risk": "integer-semantics",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "desktop/app/components/charts.py:34"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 92,
+          "samples": [
+            "desktop/app/components/charts.py:76",
+            "desktop/app/components/charts.py:122",
+            "desktop/app/components/charts.py:123"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "desktop/app/components/dialogs.py:187",
+            "desktop/app/components/dialogs.py:689"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "pyside6"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 3.6,
+      "priority": 19,
+      "exports": 55,
+      "bridgeable": 3,
+      "parse_errors": 0,
+      "notes": [
+        "1 PyPI dependency not in the crate table: check it by hand.",
+        "16 imports use aliases or virtual modules and were not followed.",
+        "Status caution: read its risks before you pick it."
+      ]
+    },
+    {
+      "id": "desktop/app/core/",
+      "package": "root",
+      "files": [
+        "desktop/app/core/__init__.py",
+        "desktop/app/core/api.py",
+        "desktop/app/core/async_worker.py",
+        "desktop/app/core/backend.py",
+        "desktop/app/core/config.py",
+        "desktop/app/core/icons.py",
+        "desktop/app/core/theme.py",
+        "desktop/app/core/utils.py"
+      ],
+      "loc": 1637,
+      "wave": 0,
+      "readiness": 1,
+      "status": "caution",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 10,
+          "samples": [
+            "desktop/app/core/api.py:74",
+            "desktop/app/core/backend.py:140",
+            "desktop/app/core/backend.py:158"
+          ]
+        },
+        {
+          "risk": "monkeypatching",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "desktop/app/core/api.py:69",
+            "desktop/app/core/api.py:176"
+          ]
+        },
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "desktop/app/core/async_worker.py:45"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 17,
+          "samples": [
+            "desktop/app/core/api.py:34",
+            "desktop/app/core/api.py:36",
+            "desktop/app/core/api.py:38"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 6,
+          "samples": [
+            "desktop/app/core/api.py:14",
+            "desktop/app/core/async_worker.py:11",
+            "desktop/app/core/async_worker.py:17"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "desktop/app/core/utils.py:152",
+            "desktop/app/core/utils.py:154",
+            "desktop/app/core/utils.py:156"
+          ]
+        },
+        {
+          "risk": "shared-state",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "desktop/app/core/backend.py:112",
+            "desktop/app/core/config.py:22",
+            "desktop/app/core/config.py:127"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 28,
+          "samples": [
+            "desktop/app/core/api.py:99",
+            "desktop/app/core/api.py:101",
+            "desktop/app/core/api.py:105"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 26,
+          "samples": [
+            "desktop/app/core/api.py:15",
+            "desktop/app/core/api.py:21",
+            "desktop/app/core/api.py:57"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 8,
+          "samples": [
+            "desktop/app/core/utils.py:146",
+            "desktop/app/core/utils.py:161",
+            "desktop/app/core/utils.py:165"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "pyside6",
+        "requests"
+      ],
+      "direct_tests": 0,
+      "fan_in": 1,
+      "density": 1.4,
+      "priority": 14,
+      "exports": 44,
+      "bridgeable": 30,
+      "parse_errors": 0,
+      "notes": [
+        "1 PyPI dependency not in the crate table: check it by hand.",
+        "8 imports use aliases or virtual modules and were not followed.",
+        "Status caution: read its risks before you pick it."
+      ]
+    },
+    {
+      "id": "desktop/app/pages/",
+      "package": "root",
+      "files": [
+        "desktop/app/pages/__init__.py",
+        "desktop/app/pages/common.py",
+        "desktop/app/pages/dashboard.py",
+        "desktop/app/pages/login.py",
+        "desktop/app/pages/prediction.py",
+        "desktop/app/pages/procurement.py",
+        "desktop/app/pages/reports.py",
+        "desktop/app/pages/sales.py",
+        "desktop/app/pages/settings.py",
+        "desktop/app/pages/stock.py",
+        "desktop/app/pages/weather.py"
+      ],
+      "loc": 4854,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 11,
+          "samples": [
+            "desktop/app/pages/dashboard.py:510",
+            "desktop/app/pages/prediction.py:451",
+            "desktop/app/pages/prediction.py:464"
+          ]
+        },
+        {
+          "risk": "monkeypatching",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "desktop/app/pages/login.py:360",
+            "desktop/app/pages/login.py:361",
+            "desktop/app/pages/login.py:389"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 26,
+          "samples": [
+            "desktop/app/pages/common.py:24",
+            "desktop/app/pages/common.py:57",
+            "desktop/app/pages/common.py:164"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 19,
+          "samples": [
+            "desktop/app/pages/common.py:145",
+            "desktop/app/pages/dashboard.py:43",
+            "desktop/app/pages/dashboard.py:117"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "desktop/app/pages/dashboard.py:511",
+            "desktop/app/pages/stock.py:376"
+          ]
+        },
+        {
+          "risk": "shared-state",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "desktop/app/pages/settings.py:644"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 39,
+          "samples": [
+            "desktop/app/pages/common.py:29",
+            "desktop/app/pages/common.py:85",
+            "desktop/app/pages/common.py:146"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "desktop/app/pages/common.py:47",
+            "desktop/app/pages/common.py:61",
+            "desktop/app/pages/settings.py:542"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "pyside6"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.2,
+      "priority": 16,
+      "exports": 25,
+      "bridgeable": 6,
+      "parse_errors": 0,
+      "notes": [
+        "1 PyPI dependency not in the crate table: check it by hand.",
+        "68 imports use aliases or virtual modules and were not followed.",
+        "Status caution: read its risks before you pick it."
+      ]
+    },
+    {
+      "id": "graphify-out/",
+      "package": "root",
+      "files": [
+        "graphify-out/detect_step.py",
+        "graphify-out/label_step.py",
+        "graphify-out/relabel_step.py"
+      ],
+      "loc": 197,
+      "wave": 0,
+      "readiness": 81,
+      "status": "ready",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "graphify-out/detect_step.py:23"
+          ]
+        },
+        {
+          "risk": "regex-syntax",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "graphify-out/relabel_step.py:118"
+          ]
+        },
+        {
+          "risk": "dynamic-regex",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "graphify-out/relabel_step.py:111"
+          ]
+        },
+        {
+          "risk": "shared-state",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "graphify-out/relabel_step.py:103"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "graphify"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 6.1,
+      "priority": 69,
+      "exports": 0,
+      "bridgeable": 0,
+      "parse_errors": 0,
+      "notes": [
+        "1 PyPI dependency not in the crate table: check it by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "packaging/",
+      "package": "root",
+      "files": [
+        "packaging/prepare_win7.py"
+      ],
+      "loc": 340,
+      "wave": 0,
+      "readiness": 70,
+      "status": "ready",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "packaging/prepare_win7.py:130"
+          ]
+        },
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "packaging/prepare_win7.py:28"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 15,
+          "samples": [
+            "packaging/prepare_win7.py:38",
+            "packaging/prepare_win7.py:47",
+            "packaging/prepare_win7.py:53"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "packaging/prepare_win7.py:25"
+          ]
+        },
+        {
+          "risk": "shared-state",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "packaging/prepare_win7.py:382"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "packaging/prepare_win7.py:130",
+            "packaging/prepare_win7.py:368"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "libcst"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.9,
+      "priority": 58,
+      "exports": 8,
+      "bridgeable": 1,
+      "parse_errors": 0,
+      "notes": [
+        "1 PyPI dependency not in the crate table: check it by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "scripts/",
+      "package": "root",
+      "files": [
+        "scripts/fetch_weather.py",
+        "scripts/generate_framework_pdf.py",
+        "scripts/render_assets.py"
+      ],
+      "loc": 1633,
+      "wave": 0,
+      "readiness": 23,
+      "status": "caution",
+      "bridge": "pyo3",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "scripts/generate_framework_pdf.py:440"
+          ]
+        },
+        {
+          "risk": "shared-state",
+          "severity": "medium",
+          "count": 56,
+          "samples": [
+            "scripts/generate_framework_pdf.py:592",
+            "scripts/generate_framework_pdf.py:637",
+            "scripts/generate_framework_pdf.py:681"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "scripts/generate_framework_pdf.py:345",
+            "scripts/generate_framework_pdf.py:517",
+            "scripts/generate_framework_pdf.py:542"
+          ]
+        },
+        {
+          "risk": "generators",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "scripts/fetch_weather.py:32"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "scripts/generate_framework_pdf.py:483"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "scripts/generate_framework_pdf.py:373"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "scripts/fetch_weather.py:48",
+            "scripts/fetch_weather.py:57",
+            "scripts/fetch_weather.py:108"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "scripts/render_assets.py:15"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "scripts/fetch_weather.py:87"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "pyside6",
+        "reportlab"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.0,
+      "priority": 26,
+      "exports": 16,
+      "bridgeable": 11,
+      "parse_errors": 0,
+      "notes": [
+        "2 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit.",
+        "`main` is defined twice. Check `scripts/fetch_weather.py:76` and `scripts/generate_framework_pdf.py:1591` before bridging the unit."
+      ]
+    }
+  ],
+  "start_here": [
+    "packaging/",
+    "backend/app/ml/",
+    "desktop/app/components/",
+    "desktop/app/pages/",
+    "desktop/app/core/"
+  ],
+  "dependencies": [
+    {
+      "name": "fastapi",
+      "used_by": 4,
+      "crates": "-",
+      "fit": "none",
+      "note": "Web framework: keep the app in Python."
+    },
+    {
+      "name": "uvicorn",
+      "used_by": 1,
+      "crates": "axum",
+      "fit": "none",
+      "note": "a server is an application rewrite, not a port"
+    },
+    {
+      "name": "pyside6",
+      "used_by": 6,
+      "crates": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "reportlab",
+      "used_by": 2,
+      "crates": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "dotenv",
+      "used_by": 1,
+      "crates": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "graphify",
+      "used_by": 1,
+      "crates": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "libcst",
+      "used_by": 1,
+      "crates": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "openpyxl",
+      "used_by": 1,
+      "crates": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "pyside2",
+      "used_by": 1,
+      "crates": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "sqlalchemy",
+      "used_by": 7,
+      "crates": "sqlx",
+      "fit": "partial",
+      "note": "ORM layers port by hand."
+    },
+    {
+      "name": "pandas",
+      "used_by": 4,
+      "crates": "polars",
+      "fit": "partial",
+      "note": "Different API; port by behavior, not by call."
+    },
+    {
+      "name": "numpy",
+      "used_by": 1,
+      "crates": "ndarray",
+      "fit": "partial",
+      "note": "Broadcasting and dtype rules differ; check numerics."
+    },
+    {
+      "name": "pydantic",
+      "used_by": 1,
+      "crates": "serde, garde",
+      "fit": "partial",
+      "note": "Validation errors will differ."
+    },
+    {
+      "name": "sklearn",
+      "used_by": 1,
+      "crates": "linfa",
+      "fit": "partial",
+      "note": "estimators have to be retrained or the model loaded"
+    },
+    {
+      "name": "requests",
+      "used_by": 2,
+      "crates": "reqwest",
+      "fit": "good",
+      "note": ""
+    },
+    {
+      "name": "httpx",
+      "used_by": 1,
+      "crates": "reqwest",
+      "fit": "good",
+      "note": ""
+    },
+    {
+      "name": "jwt",
+      "used_by": 1,
+      "crates": "jsonwebtoken",
+      "fit": "good",
+      "note": ""
+    }
+  ],
+  "whole_app": {
+    "shape": "server",
+    "entry_points": [
+      {
+        "kind": "server",
+        "path": "backend/app/main.py",
+        "evidence": "`FastAPI(` at backend/app/main.py:81"
+      },
+      {
+        "kind": "cli",
+        "path": "backend/app/seed/real_data.py",
+        "evidence": "`if __name__ == \"__main__\"` at backend/app/seed/real_data.py:983"
+      },
+      {
+        "kind": "server",
+        "path": "backend/run.py",
+        "evidence": "`uvicorn.run` at backend/run.py:19"
+      },
+      {
+        "kind": "cli",
+        "path": "desktop/run.py",
+        "evidence": "`if __name__ == \"__main__\"` at desktop/run.py:119"
+      },
+      {
+        "kind": "server",
+        "path": "packaging/prepare_win7.py",
+        "evidence": "`uvicorn.run` at packaging/prepare_win7.py:209"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/fetch_weather.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/fetch_weather.py:107"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/generate_framework_pdf.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/generate_framework_pdf.py:1610"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/render_assets.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/render_assets.py:41"
+      }
+    ],
+    "dependencies": [
+      {
+        "name": "fastapi",
+        "names": [
+          "fastapi"
+        ],
+        "declared": true,
+        "used_by": 4,
+        "crates": "-",
+        "fit": "none",
+        "note": "Web framework: keep the app in Python."
+      },
+      {
+        "name": "uvicorn",
+        "names": [
+          "uvicorn"
+        ],
+        "declared": true,
+        "used_by": 1,
+        "crates": "axum",
+        "fit": "none",
+        "note": "a server is an application rewrite, not a port"
+      },
+      {
+        "name": "pytest",
+        "names": [
+          "pytest"
+        ],
+        "declared": true,
+        "used_by": 0,
+        "crates": "-",
+        "fit": "none",
+        "note": "Tooling, not runtime."
+      },
+      {
+        "name": "pyside6",
+        "names": [
+          "pyside6"
+        ],
+        "declared": true,
+        "used_by": 6,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "reportlab",
+        "names": [
+          "reportlab"
+        ],
+        "declared": true,
+        "used_by": 2,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "dotenv",
+        "names": [
+          "dotenv"
+        ],
+        "declared": false,
+        "used_by": 1,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "graphify",
+        "names": [
+          "graphify"
+        ],
+        "declared": false,
+        "used_by": 1,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "libcst",
+        "names": [
+          "libcst"
+        ],
+        "declared": false,
+        "used_by": 1,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "openpyxl",
+        "names": [
+          "openpyxl"
+        ],
+        "declared": true,
+        "used_by": 1,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "pyside2",
+        "names": [
+          "pyside2"
+        ],
+        "declared": false,
+        "used_by": 1,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "pydantic-settings",
+        "names": [
+          "pydantic-settings"
+        ],
+        "declared": true,
+        "used_by": 0,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "python-dotenv",
+        "names": [
+          "python-dotenv"
+        ],
+        "declared": true,
+        "used_by": 0,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "python-multipart",
+        "names": [
+          "python-multipart"
+        ],
+        "declared": true,
+        "used_by": 0,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "sqlalchemy",
+        "names": [
+          "sqlalchemy"
+        ],
+        "declared": true,
+        "used_by": 7,
+        "crates": "sqlx",
+        "fit": "partial",
+        "note": "ORM layers port by hand."
+      },
+      {
+        "name": "pandas",
+        "names": [
+          "pandas"
+        ],
+        "declared": true,
+        "used_by": 4,
+        "crates": "polars",
+        "fit": "partial",
+        "note": "Different API; port by behavior, not by call."
+      },
+      {
+        "name": "numpy",
+        "names": [
+          "numpy"
+        ],
+        "declared": true,
+        "used_by": 1,
+        "crates": "ndarray",
+        "fit": "partial",
+        "note": "Broadcasting and dtype rules differ; check numerics."
+      },
+      {
+        "name": "pydantic",
+        "names": [
+          "pydantic"
+        ],
+        "declared": true,
+        "used_by": 1,
+        "crates": "serde, garde",
+        "fit": "partial",
+        "note": "Validation errors will differ."
+      },
+      {
+        "name": "scikit-learn",
+        "names": [
+          "scikit-learn",
+          "sklearn"
+        ],
+        "declared": true,
+        "used_by": 1,
+        "crates": "linfa",
+        "fit": "partial",
+        "note": "estimators have to be retrained or the model loaded"
+      },
+      {
+        "name": "httpx",
+        "names": [
+          "httpx",
+          "requests"
+        ],
+        "declared": true,
+        "used_by": 3,
+        "crates": "reqwest",
+        "fit": "good",
+        "note": ""
+      },
+      {
+        "name": "pyjwt",
+        "names": [
+          "jwt",
+          "pyjwt"
+        ],
+        "declared": true,
+        "used_by": 1,
+        "crates": "jsonwebtoken",
+        "fit": "good",
+        "note": ""
+      }
+    ],
+    "pieces": [
+      {
+        "wave": 0,
+        "units": [
+          "backend/"
+        ],
+        "loc": 16,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "backend/app/"
+        ],
+        "loc": 163,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "backend/app/api/"
+        ],
+        "loc": 2276,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "backend/app/core/"
+        ],
+        "loc": 146,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "backend/app/database/"
+        ],
+        "loc": 46,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "backend/app/ml/"
+        ],
+        "loc": 636,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "backend/app/schemas/"
+        ],
+        "loc": 164,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "backend/app/seed/"
+        ],
+        "loc": 1128,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "backend/app/services/"
+        ],
+        "loc": 1050,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "desktop/app/"
+        ],
+        "loc": 528,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "desktop/app/components/"
+        ],
+        "loc": 3474,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "desktop/app/core/"
+        ],
+        "loc": 1637,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "desktop/app/pages/"
+        ],
+        "loc": 4854,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "graphify-out/"
+        ],
+        "loc": 197,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "packaging/"
+        ],
+        "loc": 340,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "scripts/"
+        ],
+        "loc": 1633,
+        "tangled": false
+      },
+      {
+        "wave": 1,
+        "units": [
+          "desktop/"
+        ],
+        "loc": 98,
+        "tangled": false
+      }
+    ],
+    "decisions": [
+      {
+        "id": "D1",
+        "topic": "shape",
+        "question": "The app is a server, entered through backend/app/main.py, backend/app/seed/real_data.py, backend/run.py, desktop/run.py, packaging/prepare_win7.py, scripts/fetch_weather.py, scripts/generate_framework_pdf.py, scripts/render_assets.py. Port every entry point, in that shape?",
+        "recommendation": "Yes: an axum front door (`app front-door`) takes the server over first"
+      },
+      {
+        "id": "D2",
+        "topic": "error text",
+        "question": "`app replay` compares the original's error messages (error bodies) byte for byte. Is their exact wording part of the contract (scripts or users match on it)?",
+        "recommendation": "Keep it exact (the default) when anything reads the messages; otherwise record with `--error-bodies status-only`, so a case that fails with the original's exit code or status passes on other wording"
+      },
+      {
+        "id": "D3",
+        "topic": "blocked backend/",
+        "question": "backend/ is blocked: `uvicorn` has no Rust equivalent. Rework that part in Rust, or keep the unit outside?",
+        "recommendation": "Research the blocker first; then port it with the piece that uses it"
+      },
+      {
+        "id": "D4",
+        "topic": "blocked backend/app/",
+        "question": "backend/app/ is blocked: `fastapi` has no Rust equivalent. Rework that part in Rust, or keep the unit outside?",
+        "recommendation": "Research the blocker first; then port it with the piece that uses it"
+      },
+      {
+        "id": "D5",
+        "topic": "blocked backend/app/api/",
+        "question": "backend/app/api/ is blocked: `fastapi` has no Rust equivalent. Rework that part in Rust, or keep the unit outside?",
+        "recommendation": "Research the blocker first; then port it with the piece that uses it"
+      },
+      {
+        "id": "D6",
+        "topic": "blocked backend/app/core/",
+        "question": "backend/app/core/ is blocked: `fastapi` has no Rust equivalent. Rework that part in Rust, or keep the unit outside?",
+        "recommendation": "Research the blocker first; then port it with the piece that uses it"
+      },
+      {
+        "id": "D7",
+        "topic": "blocked backend/app/seed/",
+        "question": "backend/app/seed/ is blocked: Uses dynamic code (eval, code built at runtime or computed imports). Rework that part in Rust, or keep the unit outside?",
+        "recommendation": "Research the blocker first; then port it with the piece that uses it"
+      },
+      {
+        "id": "D8",
+        "topic": "blocked backend/app/services/",
+        "question": "backend/app/services/ is blocked: `fastapi` has no Rust equivalent. Rework that part in Rust, or keep the unit outside?",
+        "recommendation": "Research the blocker first; then port it with the piece that uses it"
+      },
+      {
+        "id": "D9",
+        "topic": "dependency fastapi",
+        "question": "No crate does what fastapi does (used by 4 units; Web framework: keep the app in Python). Reimplement what the app uses, or drop the feature?",
+        "recommendation": "Reimplement only the part the app uses, proved by its recorded cases"
+      },
+      {
+        "id": "D10",
+        "topic": "dependency uvicorn",
+        "question": "No crate does what uvicorn does (used by 1 unit; a server is an application rewrite, not a port). Reimplement what the app uses, or drop the feature?",
+        "recommendation": "Reimplement only the part the app uses, proved by its recorded cases"
+      },
+      {
+        "id": "D11",
+        "topic": "dependency pyside6",
+        "question": "Which crate replaces pyside6 (used by 6 units)?",
+        "recommendation": "Research it against primary sources into rust/research/pyside6.md before porting what uses it"
+      },
+      {
+        "id": "D12",
+        "topic": "dependency reportlab",
+        "question": "Which crate replaces reportlab (used by 2 units)?",
+        "recommendation": "Research it against primary sources into rust/research/reportlab.md before porting what uses it"
+      },
+      {
+        "id": "D13",
+        "topic": "dependency dotenv",
+        "question": "Which crate replaces dotenv (used by 1 unit)?",
+        "recommendation": "Research it against primary sources into rust/research/dotenv.md before porting what uses it"
+      },
+      {
+        "id": "D14",
+        "topic": "dependency graphify",
+        "question": "Which crate replaces graphify (used by 1 unit)?",
+        "recommendation": "Research it against primary sources into rust/research/graphify.md before porting what uses it"
+      },
+      {
+        "id": "D15",
+        "topic": "dependency libcst",
+        "question": "Which crate replaces libcst (used by 1 unit)?",
+        "recommendation": "Research it against primary sources into rust/research/libcst.md before porting what uses it"
+      },
+      {
+        "id": "D16",
+        "topic": "dependency openpyxl",
+        "question": "Which crate replaces openpyxl (used by 1 unit)?",
+        "recommendation": "Research it against primary sources into rust/research/openpyxl.md before porting what uses it"
+      },
+      {
+        "id": "D17",
+        "topic": "dependency pyside2",
+        "question": "Which crate replaces pyside2 (used by 1 unit)?",
+        "recommendation": "Research it against primary sources into rust/research/pyside2.md before porting what uses it"
+      },
+      {
+        "id": "D18",
+        "topic": "dependency pydantic-settings",
+        "question": "Which crate replaces pydantic-settings (declared, no unit imports it)?",
+        "recommendation": "Research it against primary sources into rust/research/pydantic-settings.md before porting what uses it"
+      },
+      {
+        "id": "D19",
+        "topic": "dependency python-dotenv",
+        "question": "Which crate replaces python-dotenv (declared, no unit imports it)?",
+        "recommendation": "Research it against primary sources into rust/research/python-dotenv.md before porting what uses it"
+      },
+      {
+        "id": "D20",
+        "topic": "dependency python-multipart",
+        "question": "Which crate replaces python-multipart (declared, no unit imports it)?",
+        "recommendation": "Research it against primary sources into rust/research/python-multipart.md before porting what uses it"
+      },
+      {
+        "id": "D21",
+        "topic": "dependency sqlalchemy",
+        "question": "sqlalchemy maps to sqlx only in part (used by 7 units; ORM layers port by hand). Use it?",
+        "recommendation": "Use sqlx, and record cases for the behavior it does not cover"
+      },
+      {
+        "id": "D22",
+        "topic": "dependency pandas",
+        "question": "pandas maps to polars only in part (used by 4 units; Different API; port by behavior, not by call). Use it?",
+        "recommendation": "Use polars, and record cases for the behavior it does not cover"
+      },
+      {
+        "id": "D23",
+        "topic": "dependency numpy",
+        "question": "numpy maps to ndarray only in part (used by 1 unit; Broadcasting and dtype rules differ; check numerics). Use it?",
+        "recommendation": "Use ndarray, and record cases for the behavior it does not cover"
+      },
+      {
+        "id": "D24",
+        "topic": "dependency pydantic",
+        "question": "pydantic maps to serde, garde only in part (used by 1 unit; Validation errors will differ). Use it?",
+        "recommendation": "Use serde, garde, and record cases for the behavior it does not cover"
+      },
+      {
+        "id": "D25",
+        "topic": "dependency scikit-learn",
+        "question": "scikit-learn maps to linfa only in part (used by 1 unit; estimators have to be retrained or the model loaded). Use it?",
+        "recommendation": "Use linfa, and record cases for the behavior it does not cover"
+      }
+    ]
+  },
+  "next": [
+    {
+      "about": "packaging/",
+      "why": "Pick 1 of 5: priority 58, readiness 70, 340 lines, status ready. Runtime wave 0. Review the flagged boundaries before recording.",
+      "undecided": [
+        "Check for shared state on this path. Compare repeated calls and a fresh run.",
+        "Capture and compare stdout. Check constructor output separately from class replay.",
+        "No Rust crate is known for `libcst`: find one, or port it first.",
+        "7 of 8 exports cannot cross the bridge as declared: `bridge` keeps them in the original and says why."
+      ],
+      "look_at": [
+        "packaging/prepare_win7.py:382",
+        "packaging/prepare_win7.py:339",
+        "packaging/prepare_win7.py:130",
+        "packaging/prepare_win7.py:28"
+      ],
+      "plan": {
+        "action": "review",
+        "runtime_wave": 0,
+        "runtime_dependencies": [],
+        "checks": [
+          {
+            "kind": "unknown-package",
+            "unit": "packaging/"
+          },
+          {
+            "kind": "state",
+            "unit": "packaging/",
+            "at": "packaging/prepare_win7.py:382"
+          },
+          {
+            "kind": "stdout",
+            "unit": "packaging/",
+            "at": "packaging/prepare_win7.py:339"
+          }
+        ]
+      }
+    },
+    {
+      "about": "backend/app/ml/",
+      "why": "Pick 2 of 5: priority 48, readiness 58, 636 lines, status ready. Runtime wave 0. Review the flagged boundaries before recording.",
+      "undecided": [
+        "Compare arguments after each call as well as the return value.",
+        "Imports it could not follow (aliases or virtual modules), so its dependencies may be incomplete: `app.models.models` in `backend/app/ml/features.py`, `app.ml.features` in `backend/app/ml/service.py`, `app.ml.trainer` in `backend/app/ml/service.py`.",
+        "4 of 20 exports cannot cross the bridge as declared: `bridge` keeps them in the original and says why."
+      ],
+      "look_at": [
+        "backend/app/ml/features.py:104",
+        "backend/app/ml/features.py",
+        "backend/app/ml/service.py",
+        "backend/app/ml/features.py:189",
+        "backend/app/ml/features.py:191"
+      ],
+      "plan": {
+        "action": "review",
+        "runtime_wave": 0,
+        "runtime_dependencies": [],
+        "checks": [
+          {
+            "kind": "unresolved",
+            "unit": "backend/app/ml/",
+            "at": "backend/app/ml/features.py"
+          },
+          {
+            "kind": "mutation",
+            "unit": "backend/app/ml/",
+            "at": "backend/app/ml/features.py:104"
+          }
+        ]
+      }
+    },
+    {
+      "about": "desktop/app/components/",
+      "why": "Pick 3 of 5: priority 19, readiness 0, 3474 lines, status caution. Runtime wave 0. Review the flagged boundaries before recording.",
+      "undecided": [
+        "Compare arguments after each call as well as the return value.",
+        "Imports it could not follow (aliases or virtual modules), so its dependencies may be incomplete: `app.core.theme` in `desktop/app/components/charts.py`, `app.core.utils` in `desktop/app/components/charts.py`, `app.components.widgets` in `desktop/app/components/dialogs.py`.",
+        "No Rust crate is known for `pyside6`: find one, or port it first.",
+        "52 of 55 exports cannot cross the bridge as declared: `bridge` keeps them in the original and says why."
+      ],
+      "look_at": [
+        "desktop/app/components/widgets.py:44",
+        "desktop/app/components/charts.py",
+        "desktop/app/components/dialogs.py",
+        "desktop/app/components/charts.py:67",
+        "desktop/app/components/charts.py:68"
+      ],
+      "plan": {
+        "action": "review",
+        "runtime_wave": 0,
+        "runtime_dependencies": [],
+        "checks": [
+          {
+            "kind": "unresolved",
+            "unit": "desktop/app/components/",
+            "at": "desktop/app/components/charts.py"
+          },
+          {
+            "kind": "unknown-package",
+            "unit": "desktop/app/components/"
+          },
+          {
+            "kind": "mutation",
+            "unit": "desktop/app/components/",
+            "at": "desktop/app/components/widgets.py:44"
+          },
+          {
+            "kind": "caution",
+            "unit": "desktop/app/components/"
+          }
+        ]
+      }
+    },
+    {
+      "about": "desktop/app/pages/",
+      "why": "Pick 4 of 5: priority 16, readiness 0, 4854 lines, status caution. Runtime wave 0. Review the flagged boundaries before recording.",
+      "undecided": [
+        "Within 2 priority points of `desktop/app/core/`: the scores do not tell them apart. Ask which the user needs first.",
+        "Check for shared state on this path. Compare repeated calls and a fresh run.",
+        "Imports it could not follow (aliases or virtual modules), so its dependencies may be incomplete: `app.components.widgets` in `desktop/app/pages/common.py`, `app.core.api` in `desktop/app/pages/common.py`, `app.core.theme` in `desktop/app/pages/common.py`.",
+        "No Rust crate is known for `pyside6`: find one, or port it first.",
+        "19 of 25 exports cannot cross the bridge as declared: `bridge` keeps them in the original and says why."
+      ],
+      "look_at": [
+        "desktop/app/pages/settings.py:644",
+        "desktop/app/pages/common.py",
+        "desktop/app/pages/dashboard.py:510",
+        "desktop/app/pages/prediction.py:451",
+        "desktop/app/pages/prediction.py:464"
+      ],
+      "plan": {
+        "action": "review",
+        "runtime_wave": 0,
+        "runtime_dependencies": [],
+        "checks": [
+          {
+            "kind": "unresolved",
+            "unit": "desktop/app/pages/",
+            "at": "desktop/app/pages/common.py"
+          },
+          {
+            "kind": "unknown-package",
+            "unit": "desktop/app/pages/"
+          },
+          {
+            "kind": "state",
+            "unit": "desktop/app/pages/",
+            "at": "desktop/app/pages/settings.py:644"
+          },
+          {
+            "kind": "caution",
+            "unit": "desktop/app/pages/"
+          }
+        ]
+      }
+    },
+    {
+      "about": "desktop/app/core/",
+      "why": "Pick 5 of 5: priority 14, readiness 1, 1637 lines, status caution. Runtime wave 0. Review the flagged boundaries before recording.",
+      "undecided": [
+        "Check for shared state on this path. Compare repeated calls and a fresh run.",
+        "Check for time or randomness on this path. Pin those inputs before recording.",
+        "Imports it could not follow (aliases or virtual modules), so its dependencies may be incomplete: `app.core.config` in `desktop/app/core/api.py`, `app.core.api` in `desktop/app/core/async_worker.py`, `app.core.async_worker` in `desktop/app/core/backend.py`.",
+        "No Rust crate is known for `pyside6`: find one, or port it first.",
+        "14 of 44 exports cannot cross the bridge as declared: `bridge` keeps them in the original and says why."
+      ],
+      "look_at": [
+        "desktop/app/core/backend.py:112",
+        "desktop/app/core/utils.py:146",
+        "desktop/app/core/api.py",
+        "desktop/app/core/async_worker.py",
+        "desktop/app/core/backend.py"
+      ],
+      "plan": {
+        "action": "review",
+        "runtime_wave": 0,
+        "runtime_dependencies": [],
+        "checks": [
+          {
+            "kind": "unresolved",
+            "unit": "desktop/app/core/",
+            "at": "desktop/app/core/api.py"
+          },
+          {
+            "kind": "unknown-package",
+            "unit": "desktop/app/core/"
+          },
+          {
+            "kind": "state",
+            "unit": "desktop/app/core/",
+            "at": "desktop/app/core/backend.py:112"
+          },
+          {
+            "kind": "clock-or-random",
+            "unit": "desktop/app/core/",
+            "at": "desktop/app/core/utils.py:146"
+          },
+          {
+            "kind": "caution",
+            "unit": "desktop/app/core/"
+          }
+        ]
+      }
+    },
+    {
+      "about": "scripts/",
+      "why": "Defer this unit until the checks below are resolved. Runtime wave 0.",
+      "undecided": [
+        "`main` is defined twice. Rename one export. If they are in separate files, you can bridge a file alone.",
+        "Check for shared state on this path. Compare repeated calls and a fresh run.",
+        "Check for time or randomness on this path. Pin those inputs before recording.",
+        "Capture and compare stdout. Check constructor output separately from class replay.",
+        "No Rust crate is known for `pyside6`, `reportlab`: find one, or port them first.",
+        "5 of 16 exports cannot cross the bridge as declared: `bridge` keeps them in the original and says why."
+      ],
+      "look_at": [
+        "scripts/fetch_weather.py:76",
+        "scripts/generate_framework_pdf.py:1591",
+        "scripts/generate_framework_pdf.py:592",
+        "scripts/fetch_weather.py:87",
+        "scripts/render_assets.py:15"
+      ],
+      "plan": {
+        "action": "defer",
+        "runtime_wave": 0,
+        "runtime_dependencies": [],
+        "checks": [
+          {
+            "kind": "name-collision",
+            "unit": "scripts/",
+            "at": "scripts/fetch_weather.py:76",
+            "also_at": "scripts/generate_framework_pdf.py:1591",
+            "detail": "`main` is defined twice."
+          },
+          {
+            "kind": "unknown-package",
+            "unit": "scripts/"
+          },
+          {
+            "kind": "state",
+            "unit": "scripts/",
+            "at": "scripts/generate_framework_pdf.py:592"
+          },
+          {
+            "kind": "clock-or-random",
+            "unit": "scripts/",
+            "at": "scripts/fetch_weather.py:87"
+          },
+          {
+            "kind": "stdout",
+            "unit": "scripts/",
+            "at": "scripts/render_assets.py:15"
+          },
+          {
+            "kind": "caution",
+            "unit": "scripts/"
+          }
+        ]
+      }
+    }
+  ]
+}

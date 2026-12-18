@@ -1,0 +1,1 @@
+[{"value":"sales","label":"Laporan Penjualan"},{"value":"demand","label":"Laporan Permintaan Obat"},{"value":"prediction","label":"Laporan Prediksi"},{"value":"model_evaluation","label":"Laporan Evaluasi Model"},{"value":"stock","label":"Laporan Stok"},{"value":"procurement","label":"Laporan Rekomendasi Pengadaan"}]

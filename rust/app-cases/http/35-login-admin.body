@@ -1,0 +1,1 @@
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.[..]","token_type":"bearer","user":{"id":1,"username":"admin","full_name":"Admin Apotek","email":"admin@apotekpahala.local","role":"admin","is_active":true,"theme":"light","font_scale":"normal"}}

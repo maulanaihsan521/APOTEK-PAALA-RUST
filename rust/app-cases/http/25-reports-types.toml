@@ -1,0 +1,13 @@
+[request]
+method = "GET"
+path = "/api/reports/types"
+
+[request.headers]
+Authorization = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJwZXR1Z2FzIiwicm9sZSI6InBldHVnYXMiLCJpYXQiOjE3OTc1MDY1MjgsImV4cCI6MjExMjg2NjUyOH0.GOgQyS00XsIAIPR9lHtFQNyPDmwO-iioIcqo-ssCy60"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"
